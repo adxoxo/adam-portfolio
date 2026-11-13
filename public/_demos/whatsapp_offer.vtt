@@ -1,50 +1,73 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.650
-whatsapp-to-offer automation. Animated system walkthrough of the documented flow. Animated from the documented flow, plus the real photo-review screen on illustrated photos. Messages and documents are simulated.
+00:00:00.456 --> 00:00:03.666
+A solar installer gets enquiries on WhatsApp,
 
 2
-00:00:02.650 --> 00:00:04.300
-A web lead lands in the automation service
+00:00:03.706 --> 00:00:05.366
+and every offer needs photos of the
 
 3
-00:00:04.350 --> 00:00:06.000
-An automated WhatsApp intro carries the form link, and the team gets a task card
+00:00:05.406 --> 00:00:08.031
+customer's meter cabinet first.
 
 4
-00:00:06.050 --> 00:00:08.000
-The customer sends photos and job details, the model qualifies them
+00:00:08.255 --> 00:00:11.590
+Customers send photos and job details through a form,
 
 5
-00:00:08.050 --> 00:00:09.850
-Then a person reviews the photos
+00:00:11.630 --> 00:00:15.855
+the lead is classified, and a person reviews the photos.
 
 6
-00:00:09.900 --> 00:00:12.600
-The reviewer swipes right to approve each photo
+00:00:16.045 --> 00:00:18.767
+The reviewer swipes through four photos on a phone:
 
 7
-00:00:12.650 --> 00:00:15.000
-Or taps yes: four photos, four decisions
+00:00:18.807 --> 00:00:21.570
+right to approve, left to reject.
 
 8
-00:00:15.050 --> 00:00:16.550
-All approved: the offer path. In this walkthrough nothing is sent
+00:00:21.783 --> 00:00:25.696
+All approved, and the case can end in a generated offer PDF.
 
 9
-00:00:16.600 --> 00:00:18.100
-Otherwise the case routes to a technician call
+00:00:25.736 --> 00:00:29.893
+Any rejection sends a technician booking link instead.
 
 10
-00:00:18.150 --> 00:00:20.100
-Approved: an offer document goes out by WhatsApp
+00:00:30.161 --> 00:00:33.396
+The outcome runs once every photo has a decision,
 
 11
-00:00:20.150 --> 00:00:23.350
-Otherwise the customer gets a link to book a technician call
+00:00:33.436 --> 00:00:36.521
+and a claim table keyed by lead stops a retry
 
 12
-00:00:23.500 --> 00:00:26.050
-whatsapp-to-offer automation. Walkthrough of the documented flow. Review screen on a local stub; no message, form, task, offer or link was sent.
+00:00:36.561 --> 00:00:39.136
+from posting the same result twice.
 
+13
+00:00:39.331 --> 00:00:41.241
+Battery size comes from one shared
+
+14
+00:00:41.281 --> 00:00:43.429
+table with upper-inclusive bounds,
+
+15
+00:00:43.469 --> 00:00:46.779
+so classification and the offer can't disagree.
+
+16
+00:00:46.819 --> 00:00:50.531
+Above thirty kilowatt-peak, a person takes over.
+
+17
+00:00:50.678 --> 00:00:54.163
+A person approves every photo before an offer goes out,
+
+18
+00:00:54.203 --> 00:00:57.078
+and special cases reach a technician.

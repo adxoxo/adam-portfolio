@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.353 --> 00:00:04.350
+A practice manager runs several gynecology practices.
+
+2
+00:00:04.390 --> 00:00:05.200
+Each month,
+
+3
+00:00:05.240 --> 00:00:09.188
+billing exports must become a fair share for every doctor.
+
+4
+00:00:09.228 --> 00:00:10.925
+She uploads the exports.
+
+5
+00:00:10.965 --> 00:00:13.363
+An unknown billing code stops the run,
+
+6
+00:00:13.403 --> 00:00:16.321
+and nothing is saved until she decides.
+
+7
+00:00:16.361 --> 00:00:20.233
+The engine sets each doctor's yearly target from her workload.
+
+8
+00:00:20.273 --> 00:00:23.196
+A manual deduction sits on top of the billed revenue,
+
+9
+00:00:23.236 --> 00:00:24.886
+with its reason.
+
+10
+00:00:24.955 --> 00:00:27.778
+Row level security decides who sees what:
+
+11
+00:00:27.818 --> 00:00:30.028
+a doctor sees only her own row,
+
+12
+00:00:30.068 --> 00:00:33.227
+a site leader only her centre's doctors.
+
+13
+00:00:33.267 --> 00:00:34.314
+For controlling,
+
+14
+00:00:34.354 --> 00:00:37.502
+costs are split across the sites by allocation keys,
+
+15
+00:00:37.542 --> 00:00:40.192
+and each site gets its own result.
+
+16
+00:00:40.273 --> 00:00:43.608
+Changes apply from a later month, never backwards,
+
+17
+00:00:43.648 --> 00:00:46.020
+and a database trigger logs every controlling
+
+18
+00:00:46.060 --> 00:00:48.923
+change with its old and new value.
+
+19
+00:00:49.000 --> 00:00:52.950
+One upload a month, and each role sees its own numbers.

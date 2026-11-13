@@ -1,0 +1,73 @@
+WEBVTT
+
+1
+00:00:00.406 --> 00:00:02.341
+A small agency keeps deals,
+
+2
+00:00:02.381 --> 00:00:05.004
+projects and invoices in separate tools,
+
+3
+00:00:05.044 --> 00:00:07.531
+so nobody sees the whole client.
+
+4
+00:00:07.634 --> 00:00:11.934
+Lead Flow's Cockpit puts the whole client path in one workspace.
+
+5
+00:00:12.056 --> 00:00:15.804
+A deal moves to Deposit paid, and its page shows the company,
+
+6
+00:00:15.844 --> 00:00:18.931
+contact and Zoho invoice draft.
+
+7
+00:00:19.050 --> 00:00:21.131
+Access is set per business area,
+
+8
+00:00:21.171 --> 00:00:23.517
+and one rule drives the menu and the
+
+9
+00:00:23.557 --> 00:00:26.146
+database's row-level security.
+
+10
+00:00:26.345 --> 00:00:28.530
+Invoice drafts wait for a person,
+
+11
+00:00:28.570 --> 00:00:31.267
+and the claim is saved before Zoho is called,
+
+12
+00:00:31.307 --> 00:00:34.070
+so one payment gets one invoice.
+
+13
+00:00:34.159 --> 00:00:36.269
+If Zoho does not answer in time,
+
+14
+00:00:36.309 --> 00:00:39.884
+the draft stays unconfirmed until someone checks.
+
+15
+00:00:39.983 --> 00:00:42.962
+An AI assistant searches WhatsApp chats and voice
+
+16
+00:00:43.002 --> 00:00:46.437
+notes through its own read-only database role.
+
+17
+00:00:46.638 --> 00:00:49.423
+Deals, companies and invoices stay connected,
+
+18
+00:00:49.463 --> 00:00:52.713
+and each role sees only its own areas.

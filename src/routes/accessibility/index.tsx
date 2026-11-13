@@ -40,7 +40,7 @@ export default component$(() => (
 				<li>nothing plays sound on its own. sound starts only when you press play with sound or the play button.</li>
 				<li>the player has play and pause, a seek bar, mute and full screen buttons, plus a captions button on videos with captions, all with text labels for screen readers.</li>
 				<li>the six selected work videos have spoken narration and no caption track. the steps still appear as text inside the picture, and the case study page of each one has a readable transcript.</li>
-				<li>every other video has a caption track that describes the steps on screen. captions start switched on and the cc button turns them off.</li>
+				<li>every other video also has spoken narration and a caption track with the same words. captions start switched on and the cc button turns them off.</li>
 				<li>if a video fails to load, the player offers a retry button and a download link.</li>
 			</ul>
 		</section>
@@ -59,8 +59,8 @@ export default component$(() => (
 		<section aria-labelledby="ac-limits">
 			<h2 id="ac-limits">known limits</h2>
 			<ul>
-				<li>the narration in the six selected work videos is a generated voice, made locally with the open kokoro speech model. it is shorter than the transcript, which keeps every detail.</li>
-				<li>the other videos have sound effects but no spoken narration. the captions carry the description instead.</li>
+				<li>the narration in every project video is a generated voice from the open kokoro speech model. the transcript on each case study page repeats the narration word for word.</li>
+				<li>the videos have no music or sound effects, only the narration.</li>
 				<li>the map is a visual layout. every project on it is a text link or button that opens the same project details, and the six selected work projects also have their own case study page.</li>
 				<li>calendly, github and the social sites have their own accessibility, which i cannot change.</li>
 				<li>the site uses the wcag 2.2 aa success criteria as its target. it has not had an independent audit.</li>

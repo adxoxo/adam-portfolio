@@ -1,38 +1,65 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.650
-standup dashboard. Application walkthrough on example records. Fictional users served from a local cache. No GitHub request was made.
+00:00:00.450 --> 00:00:03.960
+Every morning starts the same way: open pull requests,
 
 2
-00:00:02.650 --> 00:00:04.350
-Type a GitHub username and load the dashboard
+00:00:04.000 --> 00:00:06.298
+assigned issues and repository health,
 
 3
-00:00:04.400 --> 00:00:06.150
-PRs, issues and activity fill in on one screen
+00:00:06.338 --> 00:00:08.750
+spread across GitHub tabs.
 
 4
-00:00:06.200 --> 00:00:09.050
-A streak and per-repo numbers from stored history
+00:00:08.993 --> 00:00:12.703
+Standup loads all of it for one username, on one screen,
 
 5
-00:00:09.100 --> 00:00:11.850
-Per-repo health with day-over-day deltas
+00:00:12.743 --> 00:00:15.118
+with the changes since yesterday.
 
 6
-00:00:11.900 --> 00:00:14.500
-Deltas come from stored snapshots, not in-memory guesses
+00:00:15.274 --> 00:00:17.809
+The five GitHub calls run in parallel,
 
 7
-00:00:14.550 --> 00:00:16.050
-Switch to a second user
+00:00:17.849 --> 00:00:20.446
+and each failure is kept in its own section,
 
 8
-00:00:16.100 --> 00:00:19.350
-One section hits a rate limit, every other section still renders
+00:00:20.486 --> 00:00:23.349
+so one error never blanks the page.
 
 9
-00:00:19.500 --> 00:00:22.050
-standup dashboard. Real app running locally on example cache rows. No GitHub calls.
+00:00:23.620 --> 00:00:27.080
+Here the rate limit hit: the repository card says so,
 
+10
+00:00:27.120 --> 00:00:29.670
+and the rest of the page still loads.
+
+11
+00:00:29.876 --> 00:00:31.536
+Results are cached first,
+
+12
+00:00:31.576 --> 00:00:35.201
+so a reload within a minute doesn't spend the rate limit again.
+
+13
+00:00:35.892 --> 00:00:38.152
+Each fresh load writes a snapshot,
+
+14
+00:00:38.192 --> 00:00:40.877
+and trends compare it with one at least a day older,
+
+15
+00:00:40.917 --> 00:00:44.617
+so plus thirteen stars is measured, not guessed.
+
+16
+00:00:44.834 --> 00:00:48.809
+One morning page that says plainly what failed and what changed.

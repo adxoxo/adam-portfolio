@@ -13,6 +13,7 @@
 // The raw CMS rows and the raw snapshot are never changed, so the owner editor keeps
 // the full text. An id outside PUBLIC_COPY renders its row text unchanged.
 
+import { PERSONAL_PROJECTS } from './personal';
 import { PROJECTS, type Feature, type Project } from './projects';
 import { DEMOS, type Demo, type DemoKind } from './demos';
 import { LEADFLOW_COVERS, LEADFLOW_LABEL, LEADFLOW_MATCHES, LEADFLOW_PROJECTS } from './leadflow';
@@ -21,6 +22,7 @@ import { LEADFLOW_COVERS, LEADFLOW_LABEL, LEADFLOW_MATCHES, LEADFLOW_PROJECTS } 
 export const HIGHLIGHT_ORDER = [
 	'leadflow_cockpit',
 	'leadflow_visenza_dashboard',
+	'leadflow_practice_controlling',
 	'vault',
 	'grimoire',
 	'tq_chatbot',
@@ -53,7 +55,14 @@ export const NARRATED_DEMOS: ReadonlySet<string> = new Set([
 	'goatedtracking',
 	'whatsapp_offer',
 	'booking_invoice',
-	'leadflow_visenza_dashboard'
+	'leadflow_visenza_dashboard',
+	'leadflow_practice_controlling',
+	'leadflow_cockpit',
+	'leadflow_board',
+	'leadflow_leadmagnet',
+	'leadflow_invoice_webhook',
+	'leadflow_slack_mirror',
+	'leadflow_coaching_guides'
 ]);
 
 /** Client work done through an agency. The agency and the client stay unnamed, except for the
@@ -82,7 +91,7 @@ const UNVERIFIED_STATUS = new Set([
 	'booking_invoice'
 ]);
 
-/** Pieces built with Lead Flow Consulting: the four matched ids and the ten code-owned
+/** Pieces built with Lead Flow Consulting: the four matched ids and the eleven code-owned
  *  catalog entries. The label replaces the agency label, which named the same work. */
 const LEADFLOW_IDS: ReadonlySet<string> = new Set([...Object.keys(LEADFLOW_MATCHES), ...LEADFLOW_PROJECTS.map((p) => p.id)]);
 
@@ -224,6 +233,7 @@ export interface ViewProject extends Project {
 const PREVIEW_COPY: Record<string, { summary: string; category: string }> = {
 	leadflow_cockpit: { summary: 'CRM, sales and business operations in one workspace.', category: 'CRM & business dashboard' },
 	leadflow_visenza_dashboard: { summary: 'Contacts, lead stages and customer insights in one place.', category: 'CRM & lead pipeline' },
+	leadflow_practice_controlling: { summary: 'Revenue per doctor, role views and cost controlling for a practice group.', category: 'Finance & controlling dashboard' },
 	whatsapp_offer: { summary: 'From a WhatsApp enquiry to a qualified lead and offer.', category: 'Sales automation' },
 	vault: { summary: 'Money across wallets, in one place.', category: 'Personal finance' },
 	grimoire: { summary: 'Shared memory for coding agents.', category: 'Agent tools' },
@@ -329,7 +339,7 @@ export function present(rows: Project[]) {
 	const have = new Set(rows.map((r) => r.id));
 	// Public exclusions run after the join, so neither the CMS rows nor the source catalog can
 	// bring an excluded id back. Raw rows, media and the admin are not touched.
-	const projects = [...rows, ...LEADFLOW_PROJECTS.filter((p) => !have.has(p.id))].filter((p) => !PUBLIC_EXCLUDED.has(p.id));
+	const projects = [...rows, ...[...LEADFLOW_PROJECTS, ...PERSONAL_PROJECTS].filter((p) => !have.has(p.id))].filter((p) => !PUBLIC_EXCLUDED.has(p.id));
 	const highlightIds = new Set<string>(HIGHLIGHT_ORDER.filter((id) => !NEVER_HIGHLIGHT.has(id)));
 	const all: ViewProject[] = projects.map((raw) => {
 		const p = publicCopy(correct(raw));

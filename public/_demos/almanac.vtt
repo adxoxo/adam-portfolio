@@ -1,42 +1,69 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.650
-almanac. Application walkthrough on example records. Real app on an in-browser data fixture. Example tasks and habits, fixed clock.
+00:00:00.460 --> 00:00:02.733
+A freelancer plans the day at eight.
 
 2
-00:00:02.650 --> 00:00:04.050
-Today: habits, a fasting window and tasks in one view
+00:00:02.773 --> 00:00:04.695
+By eleven the morning has slipped,
 
 3
-00:00:04.100 --> 00:00:06.050
-Tick a habit and its streak moves
+00:00:04.735 --> 00:00:07.110
+and the plan is already wrong.
 
 4
-00:00:06.100 --> 00:00:08.050
-Urgency is computed from deadline and importance
+00:00:07.286 --> 00:00:11.536
+Almanac keeps tasks, habits and the timetable in one place.
 
 5
-00:00:08.100 --> 00:00:10.100
-Generate lays tasks around fixed anchors
+00:00:11.777 --> 00:00:13.637
+Generate lays tasks around fixed
 
 6
-00:00:10.150 --> 00:00:12.000
-Mark one block done, lock another
+00:00:13.677 --> 00:00:16.352
+anchors like the standup and lunch.
 
 7
-00:00:12.050 --> 00:00:13.950
-11:05: the morning slipped
+00:00:16.529 --> 00:00:19.664
+At eleven oh five, one block is done, one is locked,
 
 8
-00:00:14.000 --> 00:00:17.200
-Reflow rebuilds the rest of the day; done and locked blocks stay
+00:00:19.704 --> 00:00:21.214
+and the morning slipped.
 
 9
-00:00:17.350 --> 00:00:21.550
-Back on Today: now and next come from the new plan
+00:00:21.254 --> 00:00:23.979
+Reflow rebuilds the rest of the day.
 
 10
-00:00:21.700 --> 00:00:24.250
-almanac. Real app running locally. Supabase answered by a fixture; production never contacted.
+00:00:24.177 --> 00:00:26.425
+Reflow treats the past as history:
 
+11
+00:00:26.465 --> 00:00:28.462
+done and locked blocks stay put,
+
+12
+00:00:28.502 --> 00:00:31.427
+and only the time after now is repacked.
+
+13
+00:00:31.607 --> 00:00:33.792
+The scheduler never reads the clock.
+
+14
+00:00:33.832 --> 00:00:38.382
+Now is a parameter, so the same inputs always give the same day.
+
+15
+00:00:38.566 --> 00:00:42.251
+Tasks pack by quadrant, deadline, then the smaller estimate,
+
+16
+00:00:42.291 --> 00:00:45.141
+and a task never splits across a gap.
+
+17
+00:00:45.356 --> 00:00:49.431
+Today now shows what's now and what's next from the new plan.

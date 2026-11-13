@@ -1,34 +1,33 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.700
-invoice automation. Animated system walkthrough of the documented flow. Animated from the project summary. Sample job and amounts, no client data.
+00:00:00.457 --> 00:00:03.342
+A car detailing owner finishes jobs all day,
 
 2
-00:00:02.750 --> 00:00:04.350
-A detailing job is marked done
+00:00:03.382 --> 00:00:05.957
+then chases invoices at night.
 
 3
-00:00:04.400 --> 00:00:06.300
-An n8n workflow builds the invoice right away
+00:00:06.150 --> 00:00:09.556
+This n8n automation starts when a job is marked done,
 
 4
-00:00:06.350 --> 00:00:07.800
-The invoice goes to the customer by email
+00:00:09.596 --> 00:00:13.968
+then sends the invoice and a follow-up reminder by itself.
 
 5
-00:00:07.850 --> 00:00:10.400
-A follow-up is scheduled and sends itself
+00:00:14.271 --> 00:00:16.193
+The finished job is the trigger,
 
 6
-00:00:10.450 --> 00:00:12.450
-No paperwork after hours
+00:00:16.233 --> 00:00:18.256
+so an invoice no longer depends on
 
 7
-00:00:12.600 --> 00:00:16.300
-Invoices and reminders go out without the owner
+00:00:18.296 --> 00:00:20.471
+someone remembering to send it.
 
 8
-00:00:16.450 --> 00:00:19.000
-invoice automation. System walkthrough of the documented flow. No workflow export or client data shown.
-
+00:00:20.627 --> 00:00:24.352
+A finished job triggers its invoice and its reminder.

@@ -1,54 +1,77 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.650
-tq chatbot. Application walkthrough on example records. No AI keys here: built-in sample replies and rule scoring. Example tenants and leads.
+00:00:00.454 --> 00:00:04.239
+Agency websites lose visitors before anyone talks to them,
 
 2
-00:00:02.650 --> 00:00:03.700
-A visitor opens the chat widget on a client site
+00:00:04.279 --> 00:00:07.129
+and nobody knows who was ready to buy.
 
 3
-00:00:03.750 --> 00:00:05.450
-Turn 1: "hey, i run a digital marketing agency"
+00:00:07.283 --> 00:00:11.056
+TQ chatbot qualifies each visitor while they chat.
 
 4
-00:00:05.500 --> 00:00:07.800
-Turn 2: stated ad spend and a clear pain
+00:00:12.301 --> 00:00:15.236
+This visitor spends twenty thousand a month on ads,
 
 5
-00:00:07.850 --> 00:00:11.150
-Hot lead: the bot stops asking and offers a call
+00:00:15.276 --> 00:00:17.273
+and cost per lead has doubled.
 
 6
-00:00:11.200 --> 00:00:12.600
-Behind the scenes: the same chat in the admin console
+00:00:17.313 --> 00:00:20.526
+The bot stops asking and offers a call.
 
 7
-00:00:12.650 --> 00:00:14.900
-Turn 1 scores 1.5, the state moves to qualifying
+00:00:20.696 --> 00:00:23.218
+A separate step scores every message.
 
 8
-00:00:14.950 --> 00:00:17.000
-Turn 2 scores 10.5, past the hot threshold of 10: closing
+00:00:23.258 --> 00:00:26.093
+Here the score climbs from one and a half to ten and a half,
 
 9
-00:00:17.050 --> 00:00:19.800
-No AI key here: built-in mock replies and rule scoring
+00:00:26.133 --> 00:00:28.271
+past the hot threshold.
 
 10
-00:00:19.850 --> 00:00:22.200
-Hot, warm and cold leads land in one table
+00:00:28.477 --> 00:00:32.362
+Only the visitor's words count, and each signal needs a quote,
 
 11
-00:00:22.250 --> 00:00:24.200
-Each client is one row in the tenants table
+00:00:32.402 --> 00:00:34.287
+so the bot's own questions never make a
 
 12
-00:00:24.250 --> 00:00:27.050
-Its own personality, signal weights and thresholds
+00:00:34.327 --> 00:00:36.727
+simple hello look interested.
 
 13
-00:00:27.200 --> 00:00:29.750
-tq chatbot. Real app running locally from a sandbox copy. No AI calls, no webhooks, the call link is never opened.
+00:00:36.918 --> 00:00:40.728
+Closing needs the threshold, two exchanges, and spend,
 
+14
+00:00:40.768 --> 00:00:42.765
+urgency and a real business,
+
+15
+00:00:42.805 --> 00:00:46.418
+so one excited first message can't trigger a pitch.
+
+16
+00:00:46.617 --> 00:00:49.140
+Each client is one row with its own prompt,
+
+17
+00:00:49.180 --> 00:00:53.517
+weights and thresholds, so a new client is configuration.
+
+18
+00:00:53.720 --> 00:00:56.605
+Hot, warm and cold leads land in one table,
+
+19
+00:00:56.645 --> 00:00:58.645
+each with its next step.

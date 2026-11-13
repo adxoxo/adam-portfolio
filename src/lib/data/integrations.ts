@@ -21,6 +21,9 @@ const PROJECT_INTEGRATIONS: Record<string, readonly Feature[]> = {
 		{ label: 'HubSpot', detail: 'Synchronizes companies, contacts and deals between the CRM and the team workspace.' },
 		{ label: 'Supabase', detail: 'Stores shared business records and enforces team access through authenticated API calls.' }
 	],
+	leadflow_practice_controlling: [
+		{ label: 'Supabase', detail: 'Stores results and controlling records; row level security scopes each role to its own rows.' }
+	],
 	leadflow_visenza_dashboard: [
 		{ label: 'Brevo', detail: 'Reads newsletter subscription status into the dashboard without overwriting the contact’s consent record.' },
 		{ label: 'Supabase', detail: 'Connects authenticated staff to CRM contacts, quiz results and lead stages.' }

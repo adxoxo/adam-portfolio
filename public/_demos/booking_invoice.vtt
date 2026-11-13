@@ -1,54 +1,77 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.650
-booking-to-invoice flow. Application walkthrough with simulated integrations. Real wizard code, de-branded, with example records. Calendar, signature, payment, invoice and email are simulated.
+00:00:00.433 --> 00:00:03.418
+Booking a workshop by email takes six hand-offs,
 
 2
-00:00:02.650 --> 00:00:03.850
-One booking link: German or English on the same URL
+00:00:03.458 --> 00:00:06.433
+and each one is a chance to lose the customer.
 
 3
-00:00:03.900 --> 00:00:06.650
-The customer picks the workshop format
+00:00:06.641 --> 00:00:08.551
+One bilingual wizard covers the path
 
 4
-00:00:06.700 --> 00:00:08.750
-Pick a free day: availability here is a simulated fixture
+00:00:08.591 --> 00:00:10.664
+from a free slot to a signed,
 
 5
-00:00:08.800 --> 00:00:11.300
-Then a start time and an email address
+00:00:10.704 --> 00:00:12.266
+paid offer.
 
 6
-00:00:11.350 --> 00:00:15.250
-Company details feed the offer and the invoice
+00:00:12.450 --> 00:00:15.489
+The customer picks a day, adds company details,
 
 7
-00:00:15.300 --> 00:00:16.600
-The offer arrives pre-filled: net, VAT and total
+00:00:15.529 --> 00:00:19.274
+reviews the pre-filled offer with VAT, and pays.
 
 8
-00:00:16.600 --> 00:00:17.950
-Sign the offer: the signing window is a local stub here
+00:00:19.578 --> 00:00:21.638
+Payment can be confirmed by the provider's
 
 9
-00:00:18.000 --> 00:00:20.650
-Pay by SEPA or card: no payment provider is called
+00:00:21.678 --> 00:00:24.988
+webhook or by the customer returning first.
 
 10
-00:00:20.700 --> 00:00:22.400
-Done: in this walkthrough no invoice, email or calendar event exists
+00:00:25.028 --> 00:00:28.188
+Both events share one guarded completion handler,
 
 11
-00:00:22.450 --> 00:00:25.550
-The documented production chain: signature, payment, invoice, CRM
+00:00:28.228 --> 00:00:29.688
+and only the path that claims the
 
 12
-00:00:25.600 --> 00:00:28.250
-Then the confirmation email and scheduled reminders
+00:00:29.728 --> 00:00:32.578
+payment runs the follow-up steps.
 
 13
-00:00:28.400 --> 00:00:30.950
-booking-to-invoice flow. Wizard UI on fixtures. No calendar, payment, signature, invoice, CRM or email service was called.
+00:00:32.789 --> 00:00:34.949
+Each offer keeps one live payment:
 
+14
+00:00:34.989 --> 00:00:37.249
+an unfinished checkout is reused,
+
+15
+00:00:37.289 --> 00:00:40.139
+and a settled one starts no new payment.
+
+16
+00:00:40.324 --> 00:00:43.909
+A chosen slot is held for up to three days during checkout,
+
+17
+00:00:43.949 --> 00:00:47.599
+and the release only changes a hold that is still open.
+
+18
+00:00:47.750 --> 00:00:49.904
+Signature and payment status carry
+
+19
+00:00:49.944 --> 00:00:53.126
+straight into the invoice and CRM steps.

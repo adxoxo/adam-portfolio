@@ -1,25 +1,57 @@
 WEBVTT
 
 1
-00:00:00.700 --> 00:00:04.845
-This is the Visenza owner dashboard, shown with example records.
+00:00:00.483 --> 00:00:04.718
+Leads arrive from a quiz, a landing page and Instagram chats,
 
 2
-00:00:05.583 --> 00:00:11.497
-The overview counts contacts, new leads and the newsletter list, and shows where each lead came from.
+00:00:04.758 --> 00:00:07.883
+and the owner loses track of who came from where.
 
 3
-00:00:12.150 --> 00:00:19.642
-In the CRM, quiz, landing page and ManyChat contacts share one table, with consent and source on every row.
+00:00:08.044 --> 00:00:11.529
+The Visenza dashboard puts every contact in one table,
 
 4
-00:00:20.283 --> 00:00:26.327
-Filters and search narrow the list: first the landing page leads, then one contact by name.
+00:00:11.569 --> 00:00:14.644
+with source and consent on every row.
 
 5
-00:00:27.683 --> 00:00:34.308
-On the pipeline board, the owner drags Mara from Nurture to Cohort interested to move the follow-up forward.
+00:00:14.783 --> 00:00:17.972
+The owner filters to landing-page leads, finds Mara,
 
 6
-00:00:36.333 --> 00:00:40.771
-One dashboard to review contacts and move each lead to its next step.
+00:00:18.012 --> 00:00:21.592
+and drags her from Nurture to Cohort interested.
+
+7
+00:00:21.930 --> 00:00:26.090
+Sources are normalized when read, not enforced in the database,
+
+8
+00:00:26.130 --> 00:00:29.955
+because a strict rule would reject a live quiz submission.
+
+9
+00:00:30.117 --> 00:00:33.709
+Stages come from one list that matches a database constraint,
+
+10
+00:00:33.749 --> 00:00:37.207
+and the API checks every move before writing it.
+
+11
+00:00:37.527 --> 00:00:40.762
+A dragged card moves at once; if the server rejects it,
+
+12
+00:00:40.802 --> 00:00:42.677
+the card moves back.
+
+13
+00:00:43.531 --> 00:00:46.391
+One table and one board, so every lead's source,
+
+14
+00:00:46.431 --> 00:00:49.256
+consent and next step stay in view.

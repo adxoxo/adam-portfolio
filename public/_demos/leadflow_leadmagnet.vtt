@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.311 --> 00:00:02.721
+A coach wants to send a free guide only to
+
+2
+00:00:02.761 --> 00:00:05.261
+people who really own the inbox.
+
+3
+00:00:05.477 --> 00:00:07.275
+Each campaign gets one page with an
+
+4
+00:00:07.315 --> 00:00:10.252
+email field and a consent box.
+
+5
+00:00:10.486 --> 00:00:13.071
+A visitor enters an email, ticks the box,
+
+6
+00:00:13.111 --> 00:00:15.686
+and is asked to confirm by email.
+
+7
+00:00:15.828 --> 00:00:17.938
+The emailed link opens this page,
+
+8
+00:00:17.978 --> 00:00:20.428
+and only then is the guide sent.
+
+9
+00:00:20.650 --> 00:00:23.146
+Signup stores a random token that only
+
+10
+00:00:23.186 --> 00:00:25.214
+the confirmation email carries.
+
+11
+00:00:25.254 --> 00:00:28.056
+The browser gets back just an OK.
+
+12
+00:00:28.350 --> 00:00:31.885
+Confirmation flips the row only if it is still unconfirmed,
+
+13
+00:00:31.925 --> 00:00:33.772
+so the guide goes out once.
+
+14
+00:00:33.812 --> 00:00:36.524
+A second click just shows the page.
+
+15
+00:00:36.793 --> 00:00:39.215
+Newsletter consent is its own field.
+
+16
+00:00:39.255 --> 00:00:41.503
+The list add waits for confirmation,
+
+17
+00:00:41.543 --> 00:00:44.093
+and needs that field set to true.
+
+18
+00:00:44.286 --> 00:00:47.671
+A new campaign is one data file and the shared template.
+
+19
+00:00:47.711 --> 00:00:49.761
+No new server code.

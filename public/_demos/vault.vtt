@@ -1,42 +1,81 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.700
-aquryu vault. Application walkthrough on example records. Example wallets. The USD rate shown is a manual sample value.
+00:00:00.451 --> 00:00:02.836
+A freelancer earns in US dollars and
 
 2
-00:00:02.750 --> 00:00:05.300
-Vault opens on quick log, total balance first
+00:00:02.876 --> 00:00:05.136
+spends pesos from four wallets.
 
 3
-00:00:05.350 --> 00:00:08.250
-Tap Food: the log sheet opens with the wallet already set
+00:00:05.176 --> 00:00:08.401
+If logging takes a minute, she stops logging.
 
 4
-00:00:08.400 --> 00:00:11.500
-Type the amount on the keypad: 2, 8, 5
+00:00:08.628 --> 00:00:12.013
+Vault turns a log into one short path: pick a category,
 
 5
-00:00:11.550 --> 00:00:14.150
-Confirm: logged ₱285, Food, GCash
+00:00:12.053 --> 00:00:14.153
+key the amount, confirm.
 
 6
-00:00:14.350 --> 00:00:16.900
-The total and the GCash wallet update from that one log
+00:00:14.350 --> 00:00:18.789
+She taps Food, keys two, eight, five from GCash, and confirms.
 
 7
-00:00:17.000 --> 00:00:20.050
-Dashboard: income, spending and net position for the week
+00:00:20.550 --> 00:00:22.875
+The GCash balance and the week's spending
 
 8
-00:00:20.300 --> 00:00:23.400
-Plan: the weekly budget that income and costs allow
+00:00:22.915 --> 00:00:25.245
+update from that single entry.
 
 9
-00:00:23.500 --> 00:00:26.150
-Goals show how many weeks they take at this rate
+00:00:25.569 --> 00:00:28.054
+Money is stored as whole centavos,
 
 10
-00:00:26.400 --> 00:00:28.950
-aquryu vault. Real Vault UI running locally. Example records, fixed clock, voice and AI routes blocked.
+00:00:28.094 --> 00:00:31.279
+and conversion turns the dollar rate into whole millionths,
 
+11
+00:00:31.319 --> 00:00:34.444
+so the math avoids floating-point rounding.
+
+12
+00:00:34.567 --> 00:00:36.664
+Balances are never saved.
+
+13
+00:00:36.704 --> 00:00:38.514
+Each wallet is recomputed from its
+
+14
+00:00:38.554 --> 00:00:40.552
+opening amount and every entry,
+
+15
+00:00:40.592 --> 00:00:42.842
+so they can't fall out of step.
+
+16
+00:00:43.050 --> 00:00:46.397
+Each log is saved on the phone first, with its own ID.
+
+17
+00:00:46.437 --> 00:00:49.345
+When the signal returns, the sync is an upsert,
+
+18
+00:00:49.385 --> 00:00:51.930
+so a retry never duplicates it.
+
+19
+00:00:52.257 --> 00:00:55.842
+So logging stays fast, wallets are computed from entries,
+
+20
+00:00:55.882 --> 00:00:58.507
+and logs wait out a lost signal.

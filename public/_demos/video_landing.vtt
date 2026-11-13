@@ -1,34 +1,73 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.700
-video-first landing page. Animated system walkthrough of the documented flow. Animated from the documented flow. Sample values only, no client data.
+00:00:00.501 --> 00:00:04.111
+Someone taps a link in an Instagram bio, watches a short video,
 
 2
-00:00:02.750 --> 00:00:04.350
-A visitor arrives from a paid campaign
+00:00:04.151 --> 00:00:05.286
+and is gone.
 
 3
-00:00:04.400 --> 00:00:05.750
-One URL carries both languages
+00:00:05.326 --> 00:00:08.351
+Without a contact, there is no follow-up.
 
 4
-00:00:05.800 --> 00:00:07.250
-The form submit goes to serverless functions
+00:00:08.635 --> 00:00:11.420
+FEEL is a bilingual video landing page that
 
 5
-00:00:07.300 --> 00:00:10.550
-The lead lands in the same CRM table the quiz funnel uses
+00:00:11.460 --> 00:00:14.035
+turns that visit into a contact.
 
 6
-00:00:10.600 --> 00:00:13.750
-Brevo sends the opt-in, a webhook carries the campaign keyword to chat
+00:00:14.271 --> 00:00:18.106
+Lena enters her name, email and phone, ticks consent,
 
 7
-00:00:14.000 --> 00:00:17.900
-Both funnels land in one place
+00:00:18.146 --> 00:00:21.571
+and lands on a page that points to the WhatsApp channel.
 
 8
-00:00:18.050 --> 00:00:20.600
-video-first landing page. System walkthrough of the documented architecture. No product footage.
+00:00:21.750 --> 00:00:25.358
+Her row goes into the same contacts table as the quiz,
 
+9
+00:00:25.398 --> 00:00:26.709
+tagged landing page,
+
+10
+00:00:26.749 --> 00:00:30.795
+so the owner's CRM shows both funnels side by side.
+
+11
+00:00:31.074 --> 00:00:33.684
+The server rejects a bad email and quietly
+
+12
+00:00:33.724 --> 00:00:35.859
+drops bots that fill a hidden field,
+
+13
+00:00:35.899 --> 00:00:38.124
+before anything is written.
+
+14
+00:00:38.283 --> 00:00:40.738
+A ManyChat webhook route takes the same
+
+15
+00:00:40.778 --> 00:00:42.529
+fields behind a secret path,
+
+16
+00:00:42.569 --> 00:00:45.791
+and a wrong secret simply gets not found.
+
+17
+00:00:46.111 --> 00:00:49.921
+One visit becomes a named contact, with its source and consent,
+
+18
+00:00:49.961 --> 00:00:51.736
+ready for follow-up.

@@ -1,38 +1,77 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.700
-bilingual quiz funnel. Animated system walkthrough of the documented flow. Animated from the documented flow. Sample values only, no client data.
+00:00:00.460 --> 00:00:03.645
+A visitor from Instagram wants her quiz result.
 
 2
-00:00:02.750 --> 00:00:04.650
-A visitor answers twenty questions, in either language
+00:00:03.685 --> 00:00:05.870
+The business needs a confirmed email
 
 3
-00:00:04.700 --> 00:00:07.350
-Serverless functions hold the only key and store the lead
+00:00:05.910 --> 00:00:08.110
+and a lead it can follow up.
 
 4
-00:00:07.400 --> 00:00:09.550
-Fixed rules score the answers into one of five profiles
+00:00:08.342 --> 00:00:10.790
+Visenza Quelle is a bilingual quiz that
 
 5
-00:00:09.600 --> 00:00:11.200
-A model is consulted only when two profiles tie
+00:00:10.830 --> 00:00:13.102
+scores answers into a profile,
 
 6
-00:00:11.250 --> 00:00:13.750
-The report is built from the profile, Brevo confirms the opt-in
+00:00:13.142 --> 00:00:17.567
+and releases a tailored report after email confirmation.
 
 7
-00:00:13.800 --> 00:00:16.150
-Then the report reaches the visitor by email
+00:00:17.731 --> 00:00:20.241
+She answers the questions, gives her email,
 
 8
-00:00:16.300 --> 00:00:20.400
-The profile is decided by rules, so every result can be explained
+00:00:20.281 --> 00:00:22.981
+and confirms the link in her inbox.
 
 9
-00:00:20.550 --> 00:00:23.100
-bilingual quiz funnel. System walkthrough of the documented architecture. No product footage.
+00:00:23.674 --> 00:00:25.984
+The browser sends only answers.
 
+10
+00:00:26.024 --> 00:00:29.459
+The server validates each one and computes the score itself,
+
+11
+00:00:29.499 --> 00:00:32.849
+so a tampered request can't pick a profile.
+
+12
+00:00:33.007 --> 00:00:36.542
+The report stays locked until the email is confirmed.
+
+13
+00:00:36.582 --> 00:00:39.117
+Submitting never returns a report link,
+
+14
+00:00:39.157 --> 00:00:41.205
+and an unconfirmed request gets the
+
+15
+00:00:41.245 --> 00:00:43.932
+same answer as an unknown one.
+
+16
+00:00:44.061 --> 00:00:48.421
+If the two lowest areas tie, a model reads the free-text answer,
+
+17
+00:00:48.461 --> 00:00:52.636
+and any tie it cannot resolve falls back to a fixed type order.
+
+18
+00:00:52.783 --> 00:00:54.988
+Confirmed visitors get their report,
+
+19
+00:00:55.028 --> 00:00:57.624
+and the result lands in the CRM.

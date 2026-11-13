@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.300 --> 00:00:03.901
+People debloat their TVs. Could I hack an eight-dollar smartwatch?
+
+00:00:04.401 --> 00:00:08.536
+There was no firmware to modify, so we read the official app's Bluetooth code.
+
+00:00:08.986 --> 00:00:12.853
+We decoded its commands, pulled battery data, and tested settings.
+
+00:00:14.153 --> 00:00:20.497
+Surprise: its oxygen code just picks a random ninety-six to ninety-nine. Kind of false advertising.
+
+00:00:21.096 --> 00:00:23.164
+So we built our own native Java app.
+
+00:00:24.364 --> 00:00:26.360
+Next time: open-source firmware.

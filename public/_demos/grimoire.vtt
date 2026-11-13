@@ -1,58 +1,77 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.650
-grimoire. Application walkthrough on example records. Shown from its last commit with example notes and a stand-in embedding provider.
+00:00:00.451 --> 00:00:03.086
+A developer works with several coding agents,
 
 2
-00:00:02.650 --> 00:00:04.800
-One local graph of notes, sessions and projects
+00:00:03.126 --> 00:00:05.236
+and every new session starts cold,
 
 3
-00:00:04.850 --> 00:00:07.900
-All nodes: documents, memories and projects in one constellation
+00:00:05.276 --> 00:00:07.726
+with the project explained again.
 
 4
-00:00:07.950 --> 00:00:11.000
-Pick a project: only its one-hop neighbourhood stays in focus
+00:00:07.917 --> 00:00:11.483
+Grimoire keeps notes, memories and projects in one graph,
 
 5
-00:00:11.000 --> 00:00:13.100
-The project hub keeps living context and open tasks together
+00:00:11.523 --> 00:00:15.349
+and every agent reaches it through one MCP gateway.
 
 6
-00:00:13.150 --> 00:00:15.300
-Chronicles and linked tomes come from the same graph
+00:00:15.650 --> 00:00:17.635
+An agent on the ROAR project asks
 
 7
-00:00:15.350 --> 00:00:17.400
-Today: tasks sit on an Eisenhower board
+00:00:17.675 --> 00:00:19.760
+about token refresh under load,
 
 8
-00:00:17.450 --> 00:00:21.250
-Drag a task into Do now, tick a ritual, the streak updates
+00:00:19.800 --> 00:00:23.225
+and gets back the architecture review that flagged it.
 
 9
-00:00:21.300 --> 00:00:23.550
-Flow: generate today from tasks, rituals and anchors
+00:00:23.307 --> 00:00:25.167
+The same graph gives the developer a
 
 10
-00:00:23.600 --> 00:00:26.250
-Plans change at 11:10: pin a 2 pm client call
+00:00:25.207 --> 00:00:28.182
+project hub with living context.
 
 11
-00:00:26.300 --> 00:00:29.350
-Reflow from now: started blocks lock, the rest moves
+00:00:28.392 --> 00:00:31.190
+Retrieval fuses keyword and vector search:
 
 12
-00:00:29.350 --> 00:00:31.750
-Coding agents reach the same store through one MCP gateway
+00:00:31.230 --> 00:00:35.090
+exact names need keywords, paraphrases need vectors.
 
 13
-00:00:31.800 --> 00:00:33.950
-Each tool call writes an OpenTelemetry span to the console
+00:00:35.130 --> 00:00:38.565
+In a benchmark, recall at five was eighty-eight percent,
 
 14
-00:00:34.100 --> 00:00:36.650
-grimoire. Real Grimoire UI running locally. Example records; Ollama replaced by the built-in stand-in provider.
+00:00:38.605 --> 00:00:41.217
+against sixty-six for text search.
 
+15
+00:00:41.463 --> 00:00:45.110
+A query without a project is routed to the closest index first,
+
+16
+00:00:45.150 --> 00:00:49.438
+falls back to a global search, and reports which path it took.
+
+17
+00:00:49.615 --> 00:00:51.725
+Every tool call writes a trace span,
+
+18
+00:00:51.765 --> 00:00:54.140
+so each answer can be audited.
+
+19
+00:00:54.425 --> 00:00:58.675
+Agents start from real project context, not a blank page.

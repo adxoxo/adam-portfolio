@@ -1,54 +1,73 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.650
-moisture sensor. Application walkthrough with a simulated device. The real desktop app, driven by a simulated device that speaks the firmware protocol. Example readings.
+00:00:00.458 --> 00:00:04.155
+A rice farmer must decide if rough rice is dry enough to store.
 
 2
-00:00:02.650 --> 00:00:04.200
-A probe in the rice changes an oscillator frequency
+00:00:04.195 --> 00:00:06.583
+Too wet, and it spoils.
 
 3
-00:00:04.250 --> 00:00:05.300
-The ESP32 turns frequency into moisture, plus temperature and humidity
+00:00:06.783 --> 00:00:11.428
+The system pairs an ESP32 probe rig with a desktop app.
 
 4
-00:00:05.350 --> 00:00:06.800
-Readings stream over USB serial as moisture, temperature, humidity
+00:00:11.750 --> 00:00:14.735
+Start a collection, and the rig takes five samples,
 
 5
-00:00:06.850 --> 00:00:08.850
-The desktop app stores them for analysis and export
+00:00:14.775 --> 00:00:16.900
+mixing the rice between them.
 
 6
-00:00:08.900 --> 00:00:10.650
-The app finds the device on USB serial (a simulated device here)
+00:00:17.705 --> 00:00:20.577
+The batch averages thirteen point nine percent,
 
 7
-00:00:10.700 --> 00:00:12.950
-Start Collection: the device runs its measurement loops
+00:00:20.617 --> 00:00:23.855
+inside the twelve to fourteen percent target.
 
 8
-00:00:13.000 --> 00:00:15.950
-Five loops of 37.5 seconds each, sped up here
+00:00:24.017 --> 00:00:26.924
+Moisture shifts the probe's capacitance
 
 9
-00:00:16.000 --> 00:00:17.100
-Collection complete, every reading saved to SQLite
+00:00:26.964 --> 00:00:29.039
+and a 555 timer's frequency.
 
 10
-00:00:17.150 --> 00:00:18.550
-Show Graph opens the analysis window
+00:00:29.079 --> 00:00:32.288
+The ESP32 averages ten thousand periods and
 
 11
-00:00:18.600 --> 00:00:20.450
-Average, median and mode, with a status: optimal at 12 to 14 percent
+00:00:32.328 --> 00:00:36.177
+converts frequency with a calibration line.
 
 12
-00:00:20.500 --> 00:00:22.950
-The chart plots the last five readings, example values here
+00:00:36.500 --> 00:00:39.747
+One reading can hit a wet pocket, so every run probes,
 
 13
-00:00:23.100 --> 00:00:25.650
-moisture sensor. Real host app on a simulated device. No hardware footage; readings are example values.
+00:00:39.787 --> 00:00:42.550
+measures and mixes five times.
 
+14
+00:00:42.757 --> 00:00:44.742
+A heartbeat runs every second,
+
+15
+00:00:44.782 --> 00:00:46.267
+so a pulled cable shows as
+
+16
+00:00:46.307 --> 00:00:49.357
+disconnected instead of a silent wait.
+
+17
+00:00:49.550 --> 00:00:53.345
+Readings are saved, charted against the target band,
+
+18
+00:00:53.385 --> 00:00:55.829
+and export to CSV or PDF.

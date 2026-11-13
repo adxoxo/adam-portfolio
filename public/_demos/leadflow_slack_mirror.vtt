@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.407 --> 00:00:02.917
+A client writes in German in a shared channel,
+
+2
+00:00:02.957 --> 00:00:05.332
+and half the team cannot follow.
+
+3
+00:00:05.551 --> 00:00:08.611
+Each message is translated into simple English and
+
+4
+00:00:08.651 --> 00:00:11.661
+posted to a mirror channel with the sender's name.
+
+5
+00:00:11.701 --> 00:00:13.851
+Photos come along too.
+
+6
+00:00:14.051 --> 00:00:16.724
+Every request needs a valid Slack signature,
+
+7
+00:00:16.764 --> 00:00:18.624
+less than five minutes old.
+
+8
+00:00:18.664 --> 00:00:20.926
+Anything else is rejected.
+
+9
+00:00:21.117 --> 00:00:24.307
+Slack resends an event when the reply is slow.
+
+10
+00:00:24.347 --> 00:00:28.169
+Each event ID goes into SQLite, shared by both workers,
+
+11
+00:00:28.209 --> 00:00:30.915
+so a repeat never posts twice.
+
+12
+00:00:31.198 --> 00:00:34.883
+Bot posts are skipped, so the mirror never translates itself,
+
+13
+00:00:34.923 --> 00:00:38.098
+and one queue per mirror channel keeps the order.
+
+14
+00:00:38.251 --> 00:00:41.386
+Every client message arrives in English, in order,
+
+15
+00:00:41.426 --> 00:00:44.201
+with the sender's name and any photo.

@@ -1,42 +1,61 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.650
-moa jump. Application walkthrough of real gameplay. Real game build recorded frame by frame. The leaderboard uses the built-in mock scores.
+00:00:00.460 --> 00:00:02.845
+A fan wants a quick game on a phone break,
 
 2
-00:00:02.650 --> 00:00:04.850
-Title screen, then pick a hero
+00:00:02.885 --> 00:00:04.985
+with nothing to install.
 
 3
-00:00:04.900 --> 00:00:07.650
-Reach 8,000 to win
+00:00:05.187 --> 00:00:09.137
+Moa Jump runs in the browser: pick a hero and climb.
 
 4
-00:00:07.800 --> 00:00:10.100
-Auto-jump: steer left and right to climb
+00:00:09.943 --> 00:00:12.503
+Past a score threshold the world changes,
 
 5
-00:00:10.150 --> 00:00:12.050
-The score rises and the progress bar fills
+00:00:12.543 --> 00:00:15.518
+with faster platforms and new enemies.
 
 6
-00:00:12.100 --> 00:00:15.000
-A new world: The Chaos, with moving platforms and chasers
+00:00:15.718 --> 00:00:18.728
+Keyboard, touch and tilt feed one steering value,
 
 7
-00:00:15.400 --> 00:00:18.400
-One missed platform and the run ends
+00:00:18.768 --> 00:00:20.303
+and tilt has a dead zone,
 
 8
-00:00:18.470 --> 00:00:21.000
-Game over: the score counts up
+00:00:20.343 --> 00:00:23.118
+so a small lean doesn't move the player.
 
 9
-00:00:21.050 --> 00:00:23.900
-The leaderboard shows built-in mock scores, no server needed
+00:00:23.332 --> 00:00:25.367
+Phaser tracks one touch by default,
 
 10
-00:00:24.050 --> 00:00:26.600
-moa jump. Real gameplay from the unmodified build, recorded locally. No server, no CDN.
+00:00:25.407 --> 00:00:27.667
+so a resting thumb could swallow a tap.
 
+11
+00:00:27.707 --> 00:00:29.632
+The game tracks three.
+
+12
+00:00:29.887 --> 00:00:32.897
+Each zone is data: gravity, jump power,
+
+13
+00:00:32.937 --> 00:00:34.847
+platform mix and enemy odds,
+
+14
+00:00:34.887 --> 00:00:38.037
+with platforms spawned a screen and a half ahead.
+
+15
+00:00:38.198 --> 00:00:41.823
+It plays in the browser on keyboard, touch or tilt.

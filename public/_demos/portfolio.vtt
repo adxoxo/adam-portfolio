@@ -1,46 +1,69 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.650
-this site. Local build of this site with its public project data. The final site running locally, with 31 projects on the map.
+00:00:00.456 --> 00:00:02.941
+A hiring manager has a few minutes to judge
 
 2
-00:00:02.650 --> 00:00:04.850
-The white view: the full name, the tagline and the first actions
+00:00:02.981 --> 00:00:04.929
+what someone has actually built.
 
 3
-00:00:04.900 --> 00:00:06.700
-The first action leads to the work
+00:00:04.969 --> 00:00:07.581
+A list of tools does not show it.
 
 4
-00:00:06.700 --> 00:00:09.800
-Three project previews open the same project dialog
+00:00:07.762 --> 00:00:11.472
+This portfolio shows its projects on one page and a circuit map,
 
 5
-00:00:09.900 --> 00:00:12.350
-Each project plays its own video, with captions and controls
+00:00:11.512 --> 00:00:13.936
+with project films and notes.
 
 6
-00:00:12.350 --> 00:00:13.800
-One switch turns the page into a map of every project
+00:00:14.153 --> 00:00:16.313
+A visitor opens Vault from the map,
 
 7
-00:00:13.850 --> 00:00:15.750
-The dark view: 31 projects in four clusters
+00:00:16.353 --> 00:00:19.678
+and its film plays right in the project's dialog.
 
 8
-00:00:15.800 --> 00:00:17.400
-Clusters wired on straight and right-angle paths
+00:00:20.141 --> 00:00:22.276
+Projects load from the CMS.
 
 9
-00:00:17.400 --> 00:00:19.050
-The same page on a phone
+00:00:22.316 --> 00:00:24.551
+If that query fails or times out,
 
 10
-00:00:19.100 --> 00:00:21.400
-The map stacks its clusters for a narrow screen
+00:00:24.591 --> 00:00:27.866
+the page falls back to bundled project data.
 
 11
-00:00:21.550 --> 00:00:24.100
-this site. Local build with public project data, captured read-only. Nothing was submitted or sent.
+00:00:28.038 --> 00:00:30.511
+Public copy replaces a field only while
 
+12
+00:00:30.551 --> 00:00:32.636
+it still holds its original text,
+
+13
+00:00:32.676 --> 00:00:36.688
+so an edit made in the CMS is never overwritten.
+
+14
+00:00:36.829 --> 00:00:39.164
+Hidden projects are filtered after the CMS
+
+15
+00:00:39.204 --> 00:00:41.902
+rows and the code catalog are joined,
+
+16
+00:00:41.942 --> 00:00:44.654
+so neither source can bring one back.
+
+17
+00:00:44.881 --> 00:00:48.931
+Visitors see real work, and the owner's edits stay in place.

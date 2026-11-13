@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.402 --> 00:00:03.924
+Coaching clients kept asking the same thing between sessions:
+
+2
+00:00:03.964 --> 00:00:06.577
+how was my workflow set up again?
+
+3
+00:00:06.784 --> 00:00:09.856
+So the answers became a guide site they can follow alone,
+
+4
+00:00:09.896 --> 00:00:12.084
+in German or English.
+
+5
+00:00:12.295 --> 00:00:15.230
+A client opens the Work menu, picks Routine,
+
+6
+00:00:15.270 --> 00:00:17.470
+and gets the steps in order.
+
+7
+00:00:17.672 --> 00:00:21.232
+One click on the language toggle opens the same page in English,
+
+8
+00:00:21.272 --> 00:00:23.297
+and the choice is saved.
+
+9
+00:00:23.825 --> 00:00:25.510
+The skills guide walks through seven
+
+10
+00:00:25.550 --> 00:00:28.025
+steps to build an agent skill.
+
+11
+00:00:28.479 --> 00:00:32.351
+Every page is a plain HTML file with no build step,
+
+12
+00:00:32.391 --> 00:00:35.304
+so anyone can edit a page as it is.
+
+13
+00:00:35.453 --> 00:00:39.100
+Both languages share file names and one navigation script,
+
+14
+00:00:39.140 --> 00:00:41.753
+so switching just swaps the folder.
+
+15
+00:00:41.927 --> 00:00:45.902
+Clients can look up any step on their own, in either language.

@@ -10,7 +10,7 @@
 // - LEADFLOW_MATCHES: four existing project ids that match a source app. Their title,
 //   summary, impact, stack and system path are swapped in by presentation.ts only while
 //   the stored field still holds its legacy value, so owner edits survive.
-// - LEADFLOW_PROJECTS: ten distinct pieces with no existing id. Qualitative purpose,
+// - LEADFLOW_PROJECTS: eleven distinct pieces with no existing id. Qualitative purpose,
 //   value, stack and system path only: no years, metrics, production claims, media or
 //   private links. Internal tools are shown as an architecture overview.
 
@@ -105,6 +105,16 @@ export const LEADFLOW_PROJECTS: Project[] = [
 		stack: ['next.js', 'react', 'typescript', 'tailwind css', 'supabase'],
 		schematic: ['team login', 'access rights', 'crm contacts and companies', 'deals and pipeline', 'business operations'],
 		systemDetail: internal('an internal team workspace with crm, project and finance modules. the interface capture uses example deals and contacts.')
+	}),
+	piece({
+		id: 'leadflow_practice_controlling',
+		title: 'Practice group controlling dashboard',
+		cluster: 'fullstack',
+		summary: 'turns the monthly billing exports of a group of medical practices into revenue per doctor against a workload-based target, with a view for each role and cost controlling per site.',
+		outcomes: ['an unknown billing code stops the upload, and nothing is saved until the manager decides', 'row level security gives a doctor her own numbers and a site leader her centre'],
+		stack: ['next.js', 'react', 'typescript', 'tailwind css', 'supabase', 'postgres', 'python'],
+		schematic: ['billing exports', 'python revenue engine', 'targets and shares', 'role views', 'cost controlling', 'change log'],
+		systemDetail: internal('an internal tool behind a login for a medical client, who stays unnamed. the film uses the project components with invented records.')
 	}),
 	piece({
 		id: 'leadflow_board',
@@ -202,6 +212,11 @@ export const LEADFLOW_COVERS: Record<string, LeadflowCover> = {
 	leadflow_cockpit: {
 		src: '/project-covers/leadflow_cockpit_crm.webp',
 		alt: 'Lead Flow Cockpit sales pipeline with deals grouped by stage, rendered from the project components with example records.',
+		note: 'interface capture from project components with example records.'
+	},
+	leadflow_practice_controlling: {
+		src: '/project-covers/leadflow_practice_controlling.webp',
+		alt: 'Controlling dashboard table of revenue per doctor against a workload-based target, rendered from the project components with example records.',
 		note: 'interface capture from project components with example records.'
 	},
 	leadflow_board: overview('leadflow_board', 'the Lead Flow board'),

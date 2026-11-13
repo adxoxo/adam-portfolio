@@ -1,34 +1,57 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.700
-social publisher. Animated system walkthrough of the documented flow. Animated from the documented pipeline. No account content or model calls shown.
+00:00:00.477 --> 00:00:04.024
+One person posts to two accounts with different audiences.
 
 2
-00:00:02.750 --> 00:00:04.450
-A weekly plan turns topics into dates
+00:00:04.064 --> 00:00:07.877
+Writing both by hand, the two voices start to blur.
 
 3
-00:00:04.500 --> 00:00:06.000
-Each account gets its own register, never one post reshaped
+00:00:08.098 --> 00:00:12.083
+This publisher plans topics, drafts each track in its own voice,
 
 4
-00:00:06.050 --> 00:00:08.950
-A voice check blocks em dashes, hashtags, banned words and the wrong register
+00:00:12.123 --> 00:00:15.498
+and queues approved posts for scheduled publishing.
 
 5
-00:00:09.000 --> 00:00:11.300
-A person reviews and approves, then the draft is queued
+00:00:15.653 --> 00:00:17.750
+A person reads every draft.
 
 6
-00:00:11.350 --> 00:00:14.450
-A cron job publishes what is approved, every 15 minutes
+00:00:17.790 --> 00:00:20.963
+Approving runs the voice check again on the edited text,
 
 7
-00:00:14.600 --> 00:00:18.300
-Nothing publishes until it passes the voice check
+00:00:21.003 --> 00:00:23.978
+so an edit cannot slip past the rules.
 
 8
-00:00:18.450 --> 00:00:21.000
-social publisher. System walkthrough of the documented CLI flow. Drafts drawn as placeholders.
+00:00:24.180 --> 00:00:27.765
+Each track loads its rules from its own voice file at run time,
 
+9
+00:00:27.805 --> 00:00:30.080
+and the two are never crossed.
+
+10
+00:00:30.590 --> 00:00:35.075
+A cron job publishes due, approved posts every fifteen minutes.
+
+11
+00:00:35.115 --> 00:00:37.200
+Failed posts go back to the queue,
+
+12
+00:00:37.240 --> 00:00:40.015
+and a dry run shows what would go out.
+
+13
+00:00:40.226 --> 00:00:42.111
+Two accounts, two voices,
+
+14
+00:00:42.151 --> 00:00:45.176
+and nothing goes out without passing the voice check.

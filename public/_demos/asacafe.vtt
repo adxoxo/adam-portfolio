@@ -1,42 +1,65 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.650
-asa cafe. Application walkthrough on example records. Generic sample cafes and illustrated photos. Map tiles from OpenStreetMap.
+00:00:00.451 --> 00:00:04.361
+A remote worker in Davao City needs a café that is open now,
 
 2
-00:00:02.650 --> 00:00:04.400
-Discover cafes as a guest, no account needed
+00:00:04.401 --> 00:00:08.076
+with wifi and a socket, before her next call.
 
 3
-00:00:04.450 --> 00:00:06.350
-Filter to what is open right now
+00:00:08.223 --> 00:00:10.958
+Asa Cafe lists community-picked cafés,
 
 4
-00:00:06.400 --> 00:00:08.650
-Each card carries a short note and an open badge
+00:00:10.998 --> 00:00:14.498
+and a guest can browse and filter without an account.
 
 5
-00:00:08.700 --> 00:00:11.100
-A cafe page: open badge, amenities, best sellers and hours
+00:00:14.726 --> 00:00:17.736
+She filters for open now, opens Kape Uno,
 
 6
-00:00:11.150 --> 00:00:13.450
-The map pins every cafe in the directory
+00:00:17.776 --> 00:00:20.726
+and checks the sockets and today's hours.
 
 7
-00:00:13.500 --> 00:00:14.900
-Tap a pin to open that cafe
+00:00:20.970 --> 00:00:24.645
+Saving it is the first step that asks her to log in.
 
 8
-00:00:14.950 --> 00:00:16.050
-Want to save this cafe?
+00:00:25.317 --> 00:00:28.026
+Open now is computed from each day's hours,
 
 9
-00:00:16.100 --> 00:00:19.550
-Only now does the app ask you to log in
+00:00:28.066 --> 00:00:30.710
+including cafés that close after midnight,
 
 10
-00:00:19.700 --> 00:00:22.250
-asa cafe. Real app running locally as a guest on example cafe data. Login shown, never submitted.
+00:00:30.750 --> 00:00:33.012
+a thirty-minute closing-soon window,
 
+11
+00:00:33.052 --> 00:00:35.825
+and street cafés with only a note.
+
+12
+00:00:36.117 --> 00:00:38.540
+The database enforces the same login
+
+13
+00:00:38.580 --> 00:00:40.524
+rule with row-level policies,
+
+14
+00:00:40.564 --> 00:00:44.585
+so nobody can skip it by calling the API directly.
+
+15
+00:00:44.890 --> 00:00:48.325
+A guest finds an open café with sockets in a few taps,
+
+16
+00:00:48.365 --> 00:00:51.740
+and adding or reviewing one asks for an account.

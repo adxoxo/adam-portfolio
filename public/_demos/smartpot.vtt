@@ -1,38 +1,57 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.650
-smart pot. Animated system walkthrough of the documented flow. Drawn from the 2023 repository code. Sample readings, no hardware footage. The repo has no app screen.
+00:00:00.448 --> 00:00:02.845
+A plant owner only notices dry soil
 
 2
-00:00:02.650 --> 00:00:04.750
-Three sensor boards, each on its own NodeMCU
+00:00:02.885 --> 00:00:04.998
+when the leaves start to droop.
 
 3
-00:00:04.800 --> 00:00:06.200
-Temperature and humidity go to the API as JSON over Wi-Fi
+00:00:05.217 --> 00:00:06.779
+Sensor boards send soil,
 
 4
-00:00:06.250 --> 00:00:07.600
-Soil moisture is mapped to a percentage on the board, then posted
+00:00:06.819 --> 00:00:09.315
+temperature and humidity readings to a
 
 5
-00:00:07.650 --> 00:00:08.800
-The light sensor only prints to serial: no upload code in the repo
+00:00:09.355 --> 00:00:12.091
+Django API that stores each one.
 
 6
-00:00:08.850 --> 00:00:11.450
-The API stores each reading and returns a running average
+00:00:12.375 --> 00:00:15.085
+Each list comes back with an average on top,
 
 7
-00:00:11.500 --> 00:00:14.800
-The real API, running locally with sample readings
+00:00:15.125 --> 00:00:18.125
+a baseline to compare new readings against.
 
 8
-00:00:14.850 --> 00:00:18.100
-Soil moisture rows from the second board, same pattern
+00:00:18.317 --> 00:00:20.584
+Soil moisture is mapped on the board
 
 9
-00:00:18.250 --> 00:00:20.800
-smart pot. Walkthrough of the code plus its real API running locally. Readings are samples.
+00:00:20.624 --> 00:00:22.571
+between two calibration points,
 
+10
+00:00:22.611 --> 00:00:23.724
+dry air and water,
+
+11
+00:00:23.764 --> 00:00:27.825
+so the API stores a percentage beside the raw voltage.
+
+12
+00:00:28.136 --> 00:00:31.646
+Averages are computed when the list is read, not stored,
+
+13
+00:00:31.686 --> 00:00:34.636
+so they always cover every saved row.
+
+14
+00:00:34.820 --> 00:00:38.370
+Stored readings make changes between checks visible.
