@@ -437,19 +437,6 @@ export const DEMOS: Record<string, Demo> = {
 		"caption": "Screen recording of a real run on the live tool with public Instagram accounts, shortened and without sound.",
 		"silent": true
 	},
-	"maintenance_calendar": {
-		"id": "maintenance_calendar",
-		"url": "/demos/maintenance_calendar.mp4?v=ab602d29c261",
-		"poster": "/demos/maintenance_calendar.webp?v=2d5d67b5e374",
-		"thumb": "/demos/maintenance_calendar-thumb.webp?v=4aef4460c4eb",
-		"captions": "/demos/maintenance_calendar.vtt?v=230600e537ee",
-		"durationSeconds": 57.47,
-		"width": 1280,
-		"height": 720,
-		"bytes": 5869448,
-		"kind": "app-demo",
-		"caption": "Narrated film: the real maintenance calendar with fictional properties and an illustrated example photo, then a diagram of calendar-month due dates."
-	},
 	"relay": {
 		"id": "relay",
 		"url": "/demos/relay.mp4?v=1725b2c9ed63",
@@ -488,5 +475,44 @@ export const DEMOS: Record<string, Demo> = {
 		"bytes": 8430663,
 		"kind": "app-demo",
 		"caption": "Narrated film: the Aquryu OS home screen, a chat that proposes a new client and a draft invoice for approval, and the tasks board with Plane tickets, with example records, then diagrams of approve-before-write and database-only numbers in the briefing."
+	},
+	"maintenance_desk": {
+		"id": "maintenance_desk",
+		"url": "/demos/maintenance_desk.mp4?v=8527dec9d814",
+		"poster": "/demos/maintenance_desk.webp?v=e30d7429491b",
+		"thumb": "/demos/maintenance_desk-thumb.webp?v=5ccdf6b0807c",
+		"captions": "/demos/maintenance_desk.vtt?v=24c841214a26",
+		"durationSeconds": 79.4,
+		"width": 1280,
+		"height": 720,
+		"bytes": 7851588,
+		"kind": "app-demo",
+		"caption": "Narrated film: a tenant's leak text on the property maintenance desk becomes an urgent work order booked by fixed rules, with a Claude Haiku category label, a calendar file, vendor and owner message previews, a completion and the November owner pack, with fictional records, then a diagram of rules deciding and the model only labeling."
+	},
+	"law_intake": {
+		"id": "law_intake",
+		"url": "/demos/law_intake.mp4?v=d99a93b89f00",
+		"poster": "/demos/law_intake.webp?v=18a2fbb98292",
+		"thumb": "/demos/law_intake-thumb.webp?v=73f541e90055",
+		"captions": "/demos/law_intake.vtt?v=f786f9356103",
+		"durationSeconds": 81.53,
+		"width": 1280,
+		"height": 720,
+		"bytes": 7484803,
+		"kind": "app-demo",
+		"caption": "Narrated film: the live intake desk with fictional sample cases, from a night inquiry to a signed, paid retainer, then a diagram of where the AI stops."
+	},
+	"owner_scorecard": {
+		"id": "owner_scorecard",
+		"url": "/demos/owner_scorecard.mp4?v=cfe6e3f5e8f1",
+		"poster": "/demos/owner_scorecard.webp?v=da8d9ea8ba5e",
+		"thumb": "/demos/owner_scorecard-thumb.webp?v=af115f957134",
+		"captions": "/demos/owner_scorecard.vtt?v=4f5a8275385d",
+		"durationSeconds": 69.03,
+		"width": 1280,
+		"height": 720,
+		"bytes": 7797858,
+		"kind": "app-demo",
+		"caption": "Narrated film: a dental group's month-end totals file becomes a scorecard of gaps to the top 10% in dollars, with benchmarks and a location table, then one click writes an owner note where Claude Haiku picks the points and one action and code writes every figure, with fictional records."
 	}
 };

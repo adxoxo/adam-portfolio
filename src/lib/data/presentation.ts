@@ -33,10 +33,12 @@ export const HIGHLIGHT_ORDER = [
 	'whatsapp_offer',
 	'booking_invoice',
 	'script_finder',
-	'maintenance_calendar',
+	'maintenance_desk',
 	'relay',
 	'telegram_bots',
-	'aquryu_os'
+	'aquryu_os',
+	'law_intake',
+	'owner_scorecard'
 ] as const;
 
 /** Removed from every public view (map, dialogs, previews, case routes) by exact id. Chosen by Adam,
@@ -72,7 +74,9 @@ export const NARRATED_DEMOS: ReadonlySet<string> = new Set([
 	'leadflow_invoice_webhook',
 	'leadflow_slack_mirror',
 	'leadflow_coaching_guides',
-	'maintenance_calendar',
+	'maintenance_desk',
+	'law_intake',
+	'owner_scorecard',
 	'relay',
 	'telegram_bots',
 	'aquryu_os'
@@ -252,8 +256,7 @@ const PREVIEW_COPY: Record<string, { summary: string; category: string }> = {
 	telegram_info: { summary: 'Drop a thought in chat. AI files it as a note.', category: 'Mobile app' },
 	grimoire: { summary: 'Shared memory for coding agents.', category: 'Agent tools' },
 	goatedtracking: { summary: 'Farm records that work offline.', category: 'Farm operations' },
-	script_finder: { summary: 'Top competitor posts in, three new video scripts out.', category: 'AI research tool' },
-	maintenance_calendar: { summary: 'Recurring property upkeep, due dates and overdue work.', category: 'Property operations' }
+	script_finder: { summary: 'Top competitor posts in, three new video scripts out.', category: 'AI research tool' }
 };
 
 /** Short card copy only replaces the default public summary. Owner edits stay visible. */

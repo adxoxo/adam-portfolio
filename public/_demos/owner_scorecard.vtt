@@ -1,0 +1,97 @@
+WEBVTT
+
+1
+00:00:00.378 --> 00:00:02.751
+The average dental practice collects eighty
+
+2
+00:00:02.791 --> 00:00:04.788
+cents of each production dollar.
+
+3
+00:00:04.828 --> 00:00:08.078
+The top ten percent collect ninety-seven.
+
+4
+00:00:08.195 --> 00:00:12.193
+The office manager imports one small file of month-end totals:
+
+5
+00:00:12.233 --> 00:00:15.895
+one row per location, and no patient records.
+
+6
+00:00:16.705 --> 00:00:18.177
+The scorecard fills.
+
+7
+00:00:18.217 --> 00:00:21.190
+Each gap to the top ten percent is shown in dollars,
+
+8
+00:00:21.230 --> 00:00:24.080
+and labeled as a gap, not money lost.
+
+9
+00:00:24.218 --> 00:00:26.053
+Every measure sits next to the average
+
+10
+00:00:26.093 --> 00:00:28.353
+practice and the top ten percent,
+
+11
+00:00:28.393 --> 00:00:30.793
+with the source named on the page.
+
+12
+00:00:31.235 --> 00:00:36.260
+One location, Riverside, is below average on all five measures.
+
+13
+00:00:37.695 --> 00:00:39.143
+On the built-in sample,
+
+14
+00:00:39.183 --> 00:00:41.380
+one click asks Claude Haiku to choose the
+
+15
+00:00:41.420 --> 00:00:43.430
+points for the three largest gaps,
+
+16
+00:00:43.470 --> 00:00:45.645
+and one action for the week.
+
+17
+00:00:46.701 --> 00:00:49.774
+The model only returns choices from a fixed list.
+
+18
+00:00:49.814 --> 00:00:52.086
+Code writes every sentence and figure,
+
+19
+00:00:52.126 --> 00:00:54.721
+so the note cannot invent a number.
+
+20
+00:00:54.761 --> 00:00:57.196
+The owner gets the largest gaps in dollars
+
+21
+00:00:57.236 --> 00:00:59.059
+and one thing to fix this week:
+
+22
+00:00:59.099 --> 00:01:00.911
+start at Riverside.
+
+23
+00:01:01.761 --> 00:01:04.996
+It works on top of the software the practice already has,
+
+24
+00:01:05.036 --> 00:01:08.786
+and it holds totals only, never patient records.

@@ -1,0 +1,105 @@
+WEBVTT
+
+1
+00:00:00.427 --> 00:00:03.512
+Maintenance is a top challenge for property managers,
+
+2
+00:00:03.552 --> 00:00:07.302
+and owners judge them first on how fast they hear back.
+
+3
+00:00:07.862 --> 00:00:11.397
+A tenant texts about a leak under the sink, with a photo.
+
+4
+00:00:11.437 --> 00:00:14.572
+Two fixed questions ask if water is still flowing,
+
+5
+00:00:14.612 --> 00:00:16.812
+and if it is near electrics.
+
+6
+00:00:16.894 --> 00:00:20.204
+If a safety answer is unknown, nothing is booked.
+
+7
+00:00:20.244 --> 00:00:23.594
+The on-call manager gets a handoff with the reason.
+
+8
+00:00:24.396 --> 00:00:26.669
+With water flowing and no hazard,
+
+9
+00:00:26.709 --> 00:00:28.931
+fixed rules mark it urgent and book the
+
+10
+00:00:28.971 --> 00:00:31.871
+approved plumber into the reserved slot.
+
+11
+00:00:32.915 --> 00:00:35.075
+Claude Haiku adds a separate draft
+
+12
+00:00:35.115 --> 00:00:37.300
+that only labels the category.
+
+13
+00:00:37.340 --> 00:00:40.590
+The summary comes from the tenant's own answers.
+
+14
+00:00:40.668 --> 00:00:42.653
+The model never books anything.
+
+15
+00:00:42.693 --> 00:00:45.116
+If its answer fails the check or times out,
+
+16
+00:00:45.156 --> 00:00:48.193
+a rule-based draft is shown instead.
+
+17
+00:00:48.672 --> 00:00:51.882
+The work order holds the slot, a calendar file,
+
+18
+00:00:51.922 --> 00:00:54.407
+and labeled previews for the vendor and the owner,
+
+19
+00:00:54.447 --> 00:00:56.447
+with the approved photo.
+
+20
+00:00:57.155 --> 00:00:59.065
+When the plumber records the repair,
+
+21
+00:00:59.105 --> 00:01:03.005
+the owner update switches to the confirmed time and note.
+
+22
+00:01:04.174 --> 00:01:07.684
+The November owner pack goes from one closed and two open,
+
+23
+00:01:07.724 --> 00:01:09.834
+to two closed and one open.
+
+24
+00:01:09.874 --> 00:01:11.949
+It prints from the browser.
+
+25
+00:01:12.163 --> 00:01:15.523
+The owner hears back the same evening, with a photo,
+
+26
+00:01:15.563 --> 00:01:19.163
+and the manager keeps one record from report to repair.

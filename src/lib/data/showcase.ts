@@ -1,5 +1,5 @@
 // Source-managed public entries added on 2026-11-30: two work samples (the script finder and the
-// maintenance calendar), Aquryu OS, Relay and the Telegram bots. Like the Lead Flow catalog and the app
+// maintenance desk), Aquryu OS, Relay, the Telegram bots, and the law and dental demos. Like the Lead Flow catalog and the app
 // entries, these are authored public content in code: they create no Supabase records, and a
 // visible CMS row with the same id wins. The work samples never name the company or client
 // they were first made for.
@@ -27,20 +27,23 @@ export const SHOWCASE_PROJECTS: Project[] = [
 		y: 50
 	},
 	{
-		id: 'maintenance_calendar',
-		title: 'property maintenance calendar',
-		cluster: 'fullstack',
+		id: 'maintenance_desk',
+		title: 'property maintenance desk',
+		cluster: 'automation',
 		status: 'featured',
 		year: '2026',
-		summary: 'a preventative maintenance calendar for property managers: every recurring task sits under its property with its next due date, overdue work is flagged, and a task marked done can keep a note and a photo.',
-		outcomes: ['a manager sees overdue work per property without scanning every row', 'completions, notes and photos stay saved in the browser after a reload'],
-		stack: ['react', 'typescript', 'vite', 'indexeddb', 'papa parse'],
-		schematic: ['task list', 'next due date', 'overdue flags', 'mark done, note, photo', 'browser storage'],
+		summary: "a maintenance desk for property managers with 50 to 400 doors: a tenant's leak text becomes a work order with a booked slot, an owner update with the approved photo, and a monthly owner pack. it sits next to the recurring maintenance calendar.",
+		outcomes: ['fixed rules book the urgent repair; an unknown safety answer goes to the on-call manager instead', 'one order number ties the tenant report, the calendar entry, the vendor and owner messages and the month-end pack'],
+		stack: ['react', 'typescript', 'vite', 'cloudflare workers', 'd1', 'claude haiku api', 'ics'],
+		schematic: ['tenant text and photo', 'two fixed questions', 'fixed rules', 'work order and ics', 'owner update', 'owner pack'],
 		features: [
-			{ label: 'calendar-month dates', detail: 'next due is the last completion plus whole months, on local dates, clamped to the last day of a short month.' },
-			{ label: 'derived status', detail: 'due dates, overdue flags and counts are calculated from the stored completions, so they cannot disagree.' },
-			{ label: 'saved in the browser', detail: 'completion records and photos are kept in indexeddb; there is no server or shared account.' }
+			{ label: 'rules decide', detail: 'the model may only return a known category and the answers it used. assignment, the slot and the owner photo follow fixed rules.' },
+			{ label: 'checked ai with a fallback', detail: 'a reply that fails the check or times out is replaced by a rule-based draft. the live demo caps calls per day and caches the result.' },
+			{ label: 'one record', detail: "the vendor's completion uses the same order number, so the owner update and the month-end pack change on their own, in the property's time zone." },
+			{ label: 'the recurring calendar', detail: 'the original preventative maintenance calendar (due dates, overdue flags, completion notes and photos) stays as the desk\'s other half.' }
 		],
+		why: 'owners judge managers on how fast they hear back. one record from tenant text to owner report means the update goes out the same evening.',
+		live: 'https://realest.aquryu.space/?view=maintenance-desk',
 		github: '',
 		x: 50,
 		y: 50
@@ -89,6 +92,47 @@ export const SHOWCASE_PROJECTS: Project[] = [
 			{ label: 'one board', detail: 'plane tickets assigned to me sit next to client tasks. plane is read every five minutes and a drag saves the new state.' }
 		],
 		why: 'separate tools hid the whole picture of a client. one screen with a chat that can only propose keeps the work fast and every change deliberate.',
+		github: '',
+		x: 50,
+		y: 50
+	},
+	{
+		id: 'law_intake',
+		title: 'intake to retainer',
+		cluster: 'ai',
+		status: 'featured',
+		year: '2026',
+		summary: 'an intake desk for small law firms: every web inquiry gets an instant reply and an ai draft brief, staff check it and clear conflicts, and one click sends the engagement letter and payment link.',
+		outcomes: ['the ai only drafts; the reply and the letter are templates, and a person approves before anything goes out', 'a plain name check finds conflicts, and only the lawyer can clear a match'],
+		stack: ['javascript', 'cloudflare workers', 'cloudflare kv', 'claude haiku'],
+		schematic: ['web form', 'instant reply', 'ai draft brief', 'party and conflict check', 'letter and payment link', 'matter opened'],
+		features: [
+			{ label: 'facts, not advice', detail: 'the brief quotes the person\'s own words, lists documents to request and flags deadlines for staff; it never computes one.' },
+			{ label: 'conflict check', detail: 'every named person must be on the party list; plain name matching against the firm\'s contacts, and only the lawyer clears a match.' },
+			{ label: 'checked output', detail: 'the model answer must pass a fixed check, briefs for the fixed samples are cached, and the desk falls back to plain rules.' }
+		],
+		live: 'https://law.aquryu.space',
+		github: '',
+		x: 50,
+		y: 50
+	},
+	{
+		id: 'owner_scorecard',
+		title: 'dental owner scorecard',
+		cluster: 'ai',
+		status: 'featured',
+		year: '2026',
+		summary: 'a monthly scorecard for dental groups with 1 to 5 locations: one file of month-end totals shows each gap to the top 10% in dollars, the location to start with, and a short owner note with one action for the week.',
+		outcomes: ['the owner sees $156,200 of case-acceptance gap and $52,100 of collections gap on the first screen (fictional sample)', 'the ai only picks points and an action from fixed lists; every figure in the note comes from the scorecard'],
+		stack: ['react', 'typescript', 'vite', 'tailwind', 'papa parse', 'cloudflare workers', 'claude haiku api'],
+		schematic: ['month-end totals csv', 'file check', 'kpi math', 'gaps to top 10%', 'owner note'],
+		features: [
+			{ label: 'gaps in dollars', detail: 'collections, case acceptance, hygiene reappointment, no-shows and new patients against the average and the top 10%, with the source on the page.' },
+			{ label: 'figures from code', detail: 'the model returns ids only. code writes each sentence, so the note cannot invent a number. an unknown id, an error or a timeout shows the standard note.' },
+			{ label: 'totals only', detail: 'the file holds location totals, never patient records. an imported file stays in the browser and never reaches the ai.' }
+		],
+		why: 'most owners never see their numbers next to the best practices. one file and one page turn that into a dollar gap and one thing to do this week.',
+		live: 'https://clinic.aquryu.space',
 		github: '',
 		x: 50,
 		y: 50
