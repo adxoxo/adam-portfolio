@@ -1,0 +1,81 @@
+WEBVTT
+
+1
+00:00:00.396 --> 00:00:02.206
+A property manager tracks recurring
+
+2
+00:00:02.246 --> 00:00:04.256
+upkeep across five buildings,
+
+3
+00:00:04.296 --> 00:00:07.521
+and an overdue safety check is easy to miss.
+
+4
+00:00:07.607 --> 00:00:11.042
+The maintenance calendar lists every task under its property,
+
+5
+00:00:11.082 --> 00:00:13.757
+with its next due date and status.
+
+6
+00:00:13.861 --> 00:00:16.421
+Two filters narrow the list to one property,
+
+7
+00:00:16.461 --> 00:00:19.361
+and to the work that is due or overdue.
+
+8
+00:00:19.470 --> 00:00:21.855
+Mark done shows the next due date first,
+
+9
+00:00:21.895 --> 00:00:24.820
+then takes an optional note and a photo.
+
+10
+00:00:26.037 --> 00:00:27.572
+The row updates at once,
+
+11
+00:00:27.612 --> 00:00:30.962
+and the next due date moves one full cycle ahead.
+
+12
+00:00:32.078 --> 00:00:35.301
+Due dates add whole calendar months on local dates,
+
+13
+00:00:35.341 --> 00:00:37.363
+so January thirty first plus one
+
+14
+00:00:37.403 --> 00:00:40.053
+month is February twenty eighth.
+
+15
+00:00:40.199 --> 00:00:43.534
+Notes and photos are saved in the browser's own database,
+
+16
+00:00:43.574 --> 00:00:46.349
+so they are still there after a reload.
+
+17
+00:00:46.470 --> 00:00:49.855
+Status and overdue counts are worked out from the saved dates,
+
+18
+00:00:49.895 --> 00:00:52.020
+so they cannot disagree.
+
+19
+00:00:52.073 --> 00:00:54.258
+Overdue work stands out per property,
+
+20
+00:00:54.298 --> 00:00:57.223
+and each completion keeps its own record.

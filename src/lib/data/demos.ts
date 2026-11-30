@@ -304,6 +304,19 @@ export const DEMOS: Record<string, Demo> = {
 		"kind": "app-demo",
 		"caption": "Narrated film: real Visenza CRM components with example records, then diagrams of lead sources, stages and moves."
 	},
+	"telegram_info": {
+		"id": "telegram_info",
+		"url": "/demos/telegram_info.mp4?v=1caeb700679d",
+		"poster": "/demos/telegram_info.webp?v=746ecf6fc185",
+		"thumb": "/demos/telegram_info-thumb.webp?v=bcd35eb4ca11",
+		"captions": "/demos/telegram_info.vtt?v=605948d5432d",
+		"durationSeconds": 53.27,
+		"width": 1280,
+		"height": 720,
+		"bytes": 3896807,
+		"kind": "app-demo",
+		"caption": "Narrated film: real Telegram Info screens with example thoughts, then diagrams of save-first capture, protected edits and encrypted sync."
+	},
 	"p71_link": {
 		"id": "p71_link",
 		"url": "/demos/p71_link.mp4?v=ee90d6e21f35",
@@ -407,5 +420,70 @@ export const DEMOS: Record<string, Demo> = {
 		"bytes": 5423554,
 		"kind": "app-demo",
 		"caption": "Narrated film: the public German and English coaching guide pages, following one reader from the overview through a workflow page, the language switch and the skills guide, then diagrams of plain-file pages with no build step and one shared language switch."
+	},
+	"script_finder": {
+		"id": "script_finder",
+		"url": "/demos/script_finder.mp4?v=bac93644c367",
+		"poster": "/demos/script_finder.webp?v=b2812d305778",
+		"thumb": "/demos/script_finder-thumb.webp?v=c6e461cc6165",
+		"captions": "/demos/script_finder.vtt?v=9ca181ee803e",
+		"durationSeconds": 44.47,
+		"width": 1280,
+		"height": 720,
+		"bytes": 1174700,
+		"kind": "app-demo",
+		"caption": "Screen recording of a real run on the live tool with public Instagram accounts, shortened and without sound."
+	},
+	"maintenance_calendar": {
+		"id": "maintenance_calendar",
+		"url": "/demos/maintenance_calendar.mp4?v=ab602d29c261",
+		"poster": "/demos/maintenance_calendar.webp?v=2d5d67b5e374",
+		"thumb": "/demos/maintenance_calendar-thumb.webp?v=4aef4460c4eb",
+		"captions": "/demos/maintenance_calendar.vtt?v=230600e537ee",
+		"durationSeconds": 57.47,
+		"width": 1280,
+		"height": 720,
+		"bytes": 5869448,
+		"kind": "app-demo",
+		"caption": "Narrated film: the real maintenance calendar with fictional properties and an illustrated example photo, then a diagram of calendar-month due dates."
+	},
+	"relay": {
+		"id": "relay",
+		"url": "/demos/relay.mp4?v=1725b2c9ed63",
+		"poster": "/demos/relay.webp?v=65af6400b966",
+		"thumb": "/demos/relay-thumb.webp?v=647245732b16",
+		"captions": "/demos/relay.vtt?v=1ad9cbd21fb7",
+		"durationSeconds": 64.77,
+		"width": 1280,
+		"height": 720,
+		"bytes": 1699686,
+		"kind": "app-demo",
+		"caption": "Narrated film: the real Relay app at phone size with an example project, from the session list to an approved request and a checked preview link."
+	},
+	"telegram_bots": {
+		"id": "telegram_bots",
+		"url": "/demos/telegram_bots.mp4?v=3060f1fa7574",
+		"poster": "/demos/telegram_bots.webp?v=fdf2f357b784",
+		"thumb": "/demos/telegram_bots-thumb.webp?v=dea28b818938",
+		"captions": "/demos/telegram_bots.vtt?v=88b904f59e89",
+		"durationSeconds": 78,
+		"width": 1280,
+		"height": 720,
+		"bytes": 3565294,
+		"kind": "system-walkthrough",
+		"caption": "Narrated film: rebuilt Telegram chats and a Notion view with fictional notes and habits; the replies and Notion fields come from the bots’ own handlers."
+	},
+	"aquryu_os": {
+		"id": "aquryu_os",
+		"url": "/demos/aquryu_os.mp4?v=8783308f3a3e",
+		"poster": "/demos/aquryu_os.webp?v=d7f8bf661bd8",
+		"thumb": "/demos/aquryu_os-thumb.webp?v=55ffcd2d78df",
+		"captions": "/demos/aquryu_os.vtt?v=23b79cb6297c",
+		"durationSeconds": 79,
+		"width": 1280,
+		"height": 720,
+		"bytes": 8430663,
+		"kind": "app-demo",
+		"caption": "Narrated film: the Aquryu OS home screen, a chat that proposes a new client and a draft invoice for approval, and the tasks board with Plane tickets, with example records, then diagrams of approve-before-write and database-only numbers in the briefing."
 	}
 };

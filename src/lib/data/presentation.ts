@@ -13,10 +13,12 @@
 // The raw CMS rows and the raw snapshot are never changed, so the owner editor keeps
 // the full text. An id outside PUBLIC_COPY renders its row text unchanged.
 
-import { PERSONAL_PROJECTS } from './personal';
 import { PROJECTS, type Feature, type Project } from './projects';
 import { DEMOS, type Demo, type DemoKind } from './demos';
 import { LEADFLOW_COVERS, LEADFLOW_LABEL, LEADFLOW_MATCHES, LEADFLOW_PROJECTS } from './leadflow';
+import { APP_PROJECTS } from './apps';
+import { PERSONAL_PROJECTS } from './personal';
+import { SHOWCASE_PROJECTS } from './showcase';
 
 /** The selected work, in display order. Business CRM and dashboard work leads. */
 export const HIGHLIGHT_ORDER = [
@@ -24,11 +26,17 @@ export const HIGHLIGHT_ORDER = [
 	'leadflow_visenza_dashboard',
 	'leadflow_practice_controlling',
 	'vault',
+	'telegram_info',
 	'grimoire',
 	'tq_chatbot',
 	'goatedtracking',
 	'whatsapp_offer',
-	'booking_invoice'
+	'booking_invoice',
+	'script_finder',
+	'maintenance_calendar',
+	'relay',
+	'telegram_bots',
+	'aquryu_os'
 ] as const;
 
 /** Removed from every public view (map, dialogs, previews, case routes) by exact id. Chosen by Adam,
@@ -56,13 +64,18 @@ export const NARRATED_DEMOS: ReadonlySet<string> = new Set([
 	'whatsapp_offer',
 	'booking_invoice',
 	'leadflow_visenza_dashboard',
+	'telegram_info',
 	'leadflow_practice_controlling',
 	'leadflow_cockpit',
 	'leadflow_board',
 	'leadflow_leadmagnet',
 	'leadflow_invoice_webhook',
 	'leadflow_slack_mirror',
-	'leadflow_coaching_guides'
+	'leadflow_coaching_guides',
+	'maintenance_calendar',
+	'relay',
+	'telegram_bots',
+	'aquryu_os'
 ]);
 
 /** Client work done through an agency. The agency and the client stay unnamed, except for the
@@ -236,15 +249,18 @@ const PREVIEW_COPY: Record<string, { summary: string; category: string }> = {
 	leadflow_practice_controlling: { summary: 'Revenue per doctor, role views and cost controlling for a practice group.', category: 'Finance & controlling dashboard' },
 	whatsapp_offer: { summary: 'From a WhatsApp enquiry to a qualified lead and offer.', category: 'Sales automation' },
 	vault: { summary: 'Money across wallets, in one place.', category: 'Personal finance' },
+	telegram_info: { summary: 'Drop a thought in chat. AI files it as a note.', category: 'Mobile app' },
 	grimoire: { summary: 'Shared memory for coding agents.', category: 'Agent tools' },
-	goatedtracking: { summary: 'Farm records that work offline.', category: 'Farm operations' }
+	goatedtracking: { summary: 'Farm records that work offline.', category: 'Farm operations' },
+	script_finder: { summary: 'Top competitor posts in, three new video scripts out.', category: 'AI research tool' },
+	maintenance_calendar: { summary: 'Recurring property upkeep, due dates and overdue work.', category: 'Property operations' }
 };
 
 /** Short card copy only replaces the default public summary. Owner edits stay visible. */
 export function projectPreviewCopy(project: ViewProject) {
 	const preview = PREVIEW_COPY[project.id];
 	const defaultSummary = PUBLIC_COPY[project.id]?.summary;
-	const leadflowSummary = LEADFLOW_MATCHES[project.id]?.summary ?? LEADFLOW_PROJECTS.find((p) => p.id === project.id)?.summary;
+	const leadflowSummary = LEADFLOW_MATCHES[project.id]?.summary ?? [...LEADFLOW_PROJECTS, ...APP_PROJECTS, ...SHOWCASE_PROJECTS].find((p) => p.id === project.id)?.summary;
 	return {
 		summary: preview && (project.summary === defaultSummary || project.summary === leadflowSummary) ? preview.summary : project.summary,
 		category: preview?.category ?? ''
@@ -332,14 +348,14 @@ function noteFor(p: Project, demo: Demo | null): string {
 }
 
 /** Orders, labels, attaches demos and applies the public copy. Never drops a project;
- *  appends the source-managed Lead Flow catalog entries. */
+ *  appends the source-managed Lead Flow catalog and app entries. */
 export function present(rows: Project[]) {
-	// The code-owned Lead Flow catalog joins the visible rows. A visible row with the
+	// The code-owned Lead Flow catalog and app entries join the visible rows. A visible row with the
 	// same id wins; nothing is written to the CMS and no absent row is restored.
 	const have = new Set(rows.map((r) => r.id));
 	// Public exclusions run after the join, so neither the CMS rows nor the source catalog can
 	// bring an excluded id back. Raw rows, media and the admin are not touched.
-	const projects = [...rows, ...[...LEADFLOW_PROJECTS, ...PERSONAL_PROJECTS].filter((p) => !have.has(p.id))].filter((p) => !PUBLIC_EXCLUDED.has(p.id));
+	const projects = [...rows, ...[...LEADFLOW_PROJECTS, ...APP_PROJECTS, ...PERSONAL_PROJECTS, ...SHOWCASE_PROJECTS].filter((p) => !have.has(p.id))].filter((p) => !PUBLIC_EXCLUDED.has(p.id));
 	const highlightIds = new Set<string>(HIGHLIGHT_ORDER.filter((id) => !NEVER_HIGHLIGHT.has(id)));
 	const all: ViewProject[] = projects.map((raw) => {
 		const p = publicCopy(correct(raw));

@@ -1,0 +1,101 @@
+WEBVTT
+
+1
+00:00:00.410 --> 00:00:03.495
+A one-person agency keeps leads, clients,
+
+2
+00:00:03.535 --> 00:00:06.158
+invoices and tasks in different places,
+
+3
+00:00:06.198 --> 00:00:08.785
+so each day starts with a search.
+
+4
+00:00:08.917 --> 00:00:11.993
+Aquryu OS puts it on one screen: a chat on the left,
+
+5
+00:00:12.033 --> 00:00:14.611
+and what to do next on the right.
+
+6
+00:00:14.811 --> 00:00:17.971
+The Next column ranks the work against Adam's goals.
+
+7
+00:00:18.011 --> 00:00:20.059
+It reads Aquryu's own records,
+
+8
+00:00:20.099 --> 00:00:23.186
+Notion inbox notes and Plane tickets.
+
+9
+00:00:23.255 --> 00:00:26.315
+When a lead signs, Adam types one line with the client,
+
+10
+00:00:26.355 --> 00:00:28.405
+the rate and the hours.
+
+11
+00:00:29.261 --> 00:00:31.896
+The assistant reads the records and proposes
+
+12
+00:00:31.936 --> 00:00:34.471
+a new client with every field shown.
+
+13
+00:00:34.511 --> 00:00:37.586
+Nothing is saved until Adam approves.
+
+14
+00:00:38.273 --> 00:00:40.921
+The model can only read and propose.
+
+15
+00:00:40.961 --> 00:00:44.183
+Each write is a fixed action that runs after a click,
+
+16
+00:00:44.223 --> 00:00:47.473
+and it stops if the record changed in between.
+
+17
+00:00:47.576 --> 00:00:51.823
+One more line drafts the invoice: ten hours at sixty dollars,
+
+18
+00:00:51.863 --> 00:00:55.426
+six hundred in total, with the next invoice number.
+
+19
+00:00:56.552 --> 00:00:57.775
+In the morning briefing,
+
+20
+00:00:57.815 --> 00:01:00.587
+every amount and date comes from the database.
+
+21
+00:01:00.627 --> 00:01:02.562
+If the model writes a number of its own,
+
+22
+00:01:02.602 --> 00:01:05.277
+a plain list is shown instead.
+
+23
+00:01:05.345 --> 00:01:08.555
+Plane tickets sit on the same board as client tasks,
+
+24
+00:01:08.595 --> 00:01:11.995
+and moving a card writes the new state back to Plane.
+
+25
+00:01:13.363 --> 00:01:17.938
+One chat runs the whole agency, and Adam approves every change.

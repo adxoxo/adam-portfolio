@@ -52,6 +52,14 @@ const PROJECT_INTEGRATIONS: Record<string, readonly Feature[]> = {
 	tq_chatbot: [
 		{ label: 'DeepSeek', detail: 'Generates conversation replies and extracts lead-scoring signals, with a deterministic fallback.' },
 		{ label: 'n8n webhooks', detail: 'Routes qualified-lead events to the client’s notification and follow-up workflows.' }
+	],
+	telegram_info: [
+		{ label: 'DeepSeek', detail: 'Extracts a title, category, tags and due date from each capture through a backend, so the app never holds the key.' }
+	],
+	script_finder: [
+		{ label: 'Apify', detail: 'Scrapes the posts of all accounts in one run with a cost cap and a 10-minute timeout.' },
+		{ label: 'OpenAI speech to text', detail: 'Transcribes the audio-only file of each video post. Videos over three minutes keep their caption.' },
+		{ label: 'Claude API', detail: 'One call per run returns the shared patterns, the client differences and three scripts as checked JSON.' }
 	]
 };
 
@@ -72,8 +80,8 @@ export const INTEGRATION_GROUPS = [
 	},
 	{
 		id: 'llms', title: 'LLM APIs',
-		description: 'Claude personalizes outreach. DeepSeek scores chatbot leads and parses voice records. Bedrock personalizes quiz reports.',
-		projectIds: ['whatsapp_offer', 'tq_chatbot', 'vault', 'quiz_funnel']
+		description: 'Claude personalizes outreach. DeepSeek scores chatbot leads, parses voice records and sorts inbox notes. Bedrock personalizes quiz reports.',
+		projectIds: ['whatsapp_offer', 'tq_chatbot', 'vault', 'telegram_info', 'quiz_funnel']
 	},
 	{
 		id: 'mcp', title: 'MCP & tool servers',

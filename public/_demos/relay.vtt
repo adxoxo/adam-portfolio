@@ -1,0 +1,66 @@
+WEBVTT
+
+1
+00:00:00.460 --> 00:00:02.940
+You've stepped away from your desk.
+
+2
+00:00:02.940 --> 00:00:07.980
+One agent still has work to do, and another is waiting for input.
+
+3
+00:00:07.980 --> 00:00:13.120
+Relay brings those terminal sessions to your phone.
+
+4
+00:00:13.120 --> 00:00:17.540
+Open Relay to see the Claude and Codex sessions in one list.
+
+5
+00:00:17.540 --> 00:00:23.340
+Each card shows its project and state, so you can pick up the right session.
+
+6
+00:00:23.340 --> 00:00:27.680
+I open trail notes and ask Claude to prepare a preview.
+
+7
+00:00:27.680 --> 00:00:30.720
+Relay sends the prompt into the same TMUX pane.
+
+8
+00:00:30.720 --> 00:00:35.660
+The live terminal shows what the agent does next.
+
+9
+00:00:35.660 --> 00:00:39.380
+Claude asks for permission to write the preview file.
+
+10
+00:00:39.380 --> 00:00:41.740
+Relay shows the request beside the terminal.
+
+11
+00:00:41.740 --> 00:00:43.580
+I tap allow once.
+
+12
+00:00:43.580 --> 00:00:48.920
+Relay checks the visible prompt before it sends the approval.
+
+13
+00:00:48.920 --> 00:00:50.560
+The agent creates the file.
+
+14
+00:00:50.560 --> 00:00:53.920
+I open previews and tap open app.
+
+15
+00:00:53.920 --> 00:00:56.920
+Relay verifies the route before it offers the link.
+
+16
+00:00:56.920 --> 00:00:59.920
+The page opens in the phone browser, ready to review.
+
