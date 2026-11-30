@@ -15,6 +15,8 @@ export interface Demo {
 	bytes: number;
 	kind: DemoKind;
 	caption: string;
+	/** true when the MP4 has no audio track; the start button then says "play" */
+	silent?: boolean;
 }
 
 export const DEMOS: Record<string, Demo> = {
@@ -432,7 +434,8 @@ export const DEMOS: Record<string, Demo> = {
 		"height": 720,
 		"bytes": 1174700,
 		"kind": "app-demo",
-		"caption": "Screen recording of a real run on the live tool with public Instagram accounts, shortened and without sound."
+		"caption": "Screen recording of a real run on the live tool with public Instagram accounts, shortened and without sound.",
+		"silent": true
 	},
 	"maintenance_calendar": {
 		"id": "maintenance_calendar",

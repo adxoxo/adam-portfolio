@@ -125,7 +125,7 @@ export const VideoPlayer = component$<{ demo: Demo; title: string }>(({ demo, ti
 				</video>
 				{!st.started && !st.error && (
 					<button type="button" class="vp-big" onClick$={playWithSound}>
-						<Icon name="play" /> play with sound
+						<Icon name="play" /> {demo.silent ? 'play' : 'play with sound'}
 					</button>
 				)}
 				{st.error && (
