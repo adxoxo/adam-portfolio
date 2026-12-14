@@ -25,7 +25,7 @@ export const JOBS: Job[] = [
 		current: false,
 		logo: { src: '/brand/company-logos/leadflow.webp', w: 480, h: 72, dark: true }
 	},
-	{ name: 'Cleo', role: 'AI / Software engineer', text: 'Voice AI for automotive dealerships.', dates: '2026', current: true, logo: { src: '/brand/company-logos/cleo.svg', w: 88, h: 28 } },
+	{ name: 'Cleo', role: 'AI / Software engineer', text: 'Voice AI for automotive dealerships. Built the A2P SMS automation and AI provider failover, and tuned voice agent prompts per dealer.', dates: '2026', current: false, logo: { src: '/brand/company-logos/cleo.svg', w: 88, h: 28 } },
 	{ name: 'Typid', role: 'Co-founder / Engineer', text: 'An event platform built with trusted former colleagues.', dates: '2026', current: true, logo: { src: '/brand/company-logos/typid.svg', w: 110, h: 32 } },
 	{
 		name: 'SILVR AI Automation',
